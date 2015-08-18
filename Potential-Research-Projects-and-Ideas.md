@@ -2,7 +2,7 @@
 
 ❏ NGO's accountability towards the volunteer resources
 
-❏ Security, Transparency, Confidentiality, Privacy of projects in Restricted area
+❏ Security, Transparency, Confidentiality, Privacy of projects 
 
 ❏ Practical issue for BT in unfriendly world
 
