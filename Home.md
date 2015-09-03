@@ -3,29 +3,29 @@ Welcome to the Volunteer-Projects wiki!
 Here is a list of projects that you can initiate, contribute and pray about it ....
 ## Potential Service/Product
 
-❏ Collaborative Biblical Language lexion
+❏ Collaborative Biblical Language lexion(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster)
 
 ❏ Technology Literacy for Majority World
 
-❏ MTT-sitting program 1 comment
+❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively.
 
-❏ Diaspora Chinese Store for Scriptural Engagement/Distribution
+❏ Diaspora Chinese Store for Scriptural Engagement/Distribution(I heard that some Chinese stores in Vanuatu help selling vernacular Bible)
 
-❏ Bridging up gap for Chinese using MTT to global community
+❏ Bridging up gap for Chinese using MTT to global community(Unfortunately, Global and international community using English or other European language as the language, how can we have global Chinese community? Do people have to learned colonial language in order to participate in Bible Translation? Can some of our bilingual Chinese Christians friends bridging the language and cultural barrier between the East and West?
 
-❏ Advocacy of BT/SE in Chinese diaspora ministry
+❏ Advocacy of BT/SE in Chinese diaspora ministry -- Bible Translation ministry has a rather long history in the west, SE(Scriptural Engagement) is still quite new even for English speaking world. What good if Chinese Christian translated the Bible without the right attitude, study and following the scripture. How can Scriptural Engagement be translated.
 
-❏ Global Diaspora Forum engagement(Manila, 2013)
+❏ Global Diaspora Forum engagement(Manila, 2013) -- How can Chinese diaspora GOSP4EL contribute in the Global diaspora dialogue in the future.
 
 ❏ Collaborative Annotated Bibliography for Chinese users
 
-❏ compile Jeremiah and others' writing and resources about CDL
+❏ compile Jeremiah and others' writing and resources about CDL(Chinese diaspora laity)
 
 ❏ Summarize and translate my writing into Chinese book
 
-❏ hardware development and design
+❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book)
 
-❏ China based Technical suppliers and trading for BT projectz
+❏ China based Technical suppliers and trading for BT project
 
 ❏ Cloning and contextualized Door43 in global Chinese context
 
@@ -49,15 +49,15 @@ Here is a list of projects that you can initiate, contribute and pray about it .
 
 ❏ project management training
 
-❏ orientation for new team
+❏ orientation for new teams
 
-❏ conflict resolution
+❏ conflict resolution(e.g. for Global or intercultural teams)
 
 ❏ Scriptural engagement with Chi. Diaspora near the BT projects
 
 ❏ Translating instruction for keyboarding non-Roman script, etc.
 
-❏ Support for language technology
+❏ Support for language technology(provide training for Translation software)
 
 ❏ liaison for computer support
 
