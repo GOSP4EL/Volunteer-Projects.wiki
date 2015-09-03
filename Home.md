@@ -107,4 +107,4 @@ Here is a list of projects that you can initiate, contribute and pray about it .
 
 ❏ MVP -- minimal viable product
 
-❏ Blog in Chinese Bibletranslator.org
+❏ Blog in Chinese Bibletranslator.org (Jeremiah already http://gosp4el.blogspot.com/)
