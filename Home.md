@@ -1,6 +1,8 @@
 Welcome to the Volunteer-Projects wiki!
 
 Here is a list of projects that you can initiate, contribute and pray about it ....
+Since I am interested in engagement Chinese Diaspora Evangelical Laities, I would appreciate if someone can help translate some of this project into Chinese. 
+
 ## Potential Service/Product
 
 ❏ Collaborative Biblical Language lexion(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster)
