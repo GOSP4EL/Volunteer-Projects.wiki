@@ -6,29 +6,50 @@ How can we deal with ideas and potential Service/Product? We may consider the 17
 "Problem Solving, Human-Centered Design, and Strategic Processes" by 
 Paul Brest, Nadia Roumani, and Jason Bade.
 The 17 steps are:
-Define The Problem 
+Define The Problem ### 
+
 Step 1. Describe the problem 
+
 Step 2. Identify the relevant stakeholders, understand their motivations and behaviors, and 
-understand the systems in which they operate 
-Step 3. Identify whose problem it is—i.e., who are the potential beneficiaries of a solution  7 
+understand the systems in which they operate###  
+
+Step 3. Identify whose problem it is—i.e., who are the potential beneficiaries of a solution  
+
 Step 4. Describe why the problem is important to the decision maker
+
 Step 5. Describe the ideal world in the absence of the problem 
+
 Step 6. Reconsider your statement of the problem and ask what strategies may best achieve 
-your goals. Step 7. Prioritize and narrow the range of your intended beneficiaries 
+your goals. 
+
+Step 7. Prioritize and narrow the range of your intended beneficiaries 
+
 Step 8. Identify the beneficiaries’ needs 
+
 Step 9. Learn whether other organizations are addressing the problem effectively 
-Frame the Problem 
+
+### Frame the Problem 
+
 Step 10. Articulate and prioritize the needs that you will address 
-Solve the Problem 
+
+### Solve the Problem 
+
 Step 11. Revisit key stakeholders to understand their motivations, behaviors, and needs and 
 the systems in which they operate 
+
 Step 12. Identify barriers to moving from the present state to the ideal state
+
 Step 13. Articulate “design mandates” and posit strategies that could transcend barriers, 
 address needs, and facilitate change  
+
 Step 14. Brainstorm questions emerging from the design mandate 
+
 Step 15. Select several promising strategies from those generated  
+
 Step 16. Turn the selected strategies into logic models and compare them to one another 
-Implement, Observe, Learn, and Evaluate  
+
+### Implement, Observe, Learn, and Evaluate  
+
 Step 17. Prototype the selected solutions to test for their viability 
 
 
