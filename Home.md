@@ -1,4 +1,4 @@
-Welcome to the Volunteer-Projects wiki!
+#Welcome to the Volunteer-Projects wiki!
 
 Here is a list of projects that you can initiate, contribute and pray about it ....
 Since I am interested in engagement Chinese Diaspora Evangelical Laities, I would appreciate if someone can help translate some of this project into Chinese. 
@@ -6,12 +6,12 @@ How can we deal with ideas and potential Service/Product? We may consider the 17
 "Problem Solving, Human-Centered Design, and Strategic Processes" by 
 Paul Brest, Nadia Roumani, and Jason Bade.
 The 17 steps are:
-Define The Problem ### 
+### Define The Problem 
 
 Step 1. Describe the problem 
 
 Step 2. Identify the relevant stakeholders, understand their motivations and behaviors, and 
-understand the systems in which they operate###  
+understand the systems in which they operate  
 
 Step 3. Identify whose problem it is—i.e., who are the potential beneficiaries of a solution  
 
