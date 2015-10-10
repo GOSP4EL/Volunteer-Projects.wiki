@@ -7,7 +7,9 @@
 
 ## Theory of Change?
 
-Consider specific: Population, Geography,
+specific: Population, Geography, Outcome, Time frame
+
+consider: Value, Data and Trade Off
 
 ## Logic Model/Strategic Plan
 
