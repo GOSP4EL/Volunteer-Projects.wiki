@@ -1,4 +1,5 @@
-#Welcome to the Volunteer-Projects wiki!
+#Welcome to GOSP4EL Global Open Source Projects for Evangelical Laities
+# the Volunteer-Projects wiki!
 
 Here is a list of projects that you can initiate, contribute and pray about it ....
 Since I am interested in engagement Chinese Diaspora Evangelical Laities, I would appreciate if someone can help translate some of these projects into Chinese or help cleaning up English. 
