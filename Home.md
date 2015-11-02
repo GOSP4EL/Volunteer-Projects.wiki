@@ -57,10 +57,10 @@ Step 17. Prototype the selected solutions to test for their viability
 
 
 
-## Potential Service/Product
+# Potential Service/Product
 
 
-# Language Technology
+## Language Technology
 
 ❏ Localized Bibledit interface(e.g. Chinese, other languages), posted Oct 2015
 
@@ -73,7 +73,7 @@ Step 17. Prototype the selected solutions to test for their viability
 
 
 
-# Information and Communication Technology
+## Information and Communication Technology
 
 ❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015
 
@@ -90,7 +90,7 @@ Step 17. Prototype the selected solutions to test for their viability
 
 
 
-# Education
+## Education
 
 ❏ Technology Literacy for Majority World, posted July 2015
 
@@ -106,15 +106,13 @@ Step 17. Prototype the selected solutions to test for their viability
 
 ❏ MK/TCK internship program, posted July 2015
 
-# Governance and Administration
+## Governance and Administration
 
 ❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
 
 ❏ project management training, posted July 2015
 
-# Social Enterprise and Community Development
-
-
+## Social Enterprise and Community Development
 
 
 ❏ social enterprise for BT, posted July 2015
@@ -122,9 +120,7 @@ Step 17. Prototype the selected solutions to test for their viability
 ❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course
 
 
-
-
-# Scriptural Translation and Engagement
+## Scriptural Translation and Engagement
 
 ❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015
 
@@ -154,7 +150,7 @@ Step 17. Prototype the selected solutions to test for their viability
 
 ❏ MTT or local colleague internship program, posted July 2015
 
-# Exegetical Consultants
+## Exegetical Consultants
 
 ❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015, 
 
@@ -167,7 +163,7 @@ A lot of good b/s sharing Exegetical resources in Facebook
 ❏ Scholar Biblical Background research project, posted July 2015
 
 
-# Global Translation/networking
+## Global Translation/networking
 
 ❏ Collaborative Biblical Language lexicon(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster), a proposal will be presented by Jeremiah Chung
 
@@ -189,7 +185,7 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ❏ Engage PBT and WO(Taiwan), posted July 2015
 
 
-# Research and Development
+## Research and Development
 
 ❏ Global Diaspora Forum engagement(Manila, 2013) -- How can Chinese diaspora GOSP4EL contribute in the Global diaspora dialogue in the future. posted in July 2015, Connect with Lausane Group about Chinese translation for their prayer news
 
@@ -199,14 +195,14 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 
 ❏ MVP -- minimal viable product, posted July 2015
 
-# Training
+## Training
 
 ❏ regularly short-term engagement from Chi. Churches, posted July 2015
 
 ❏ training material development, posted July 2015
 ---
 
-#Micellenious
+##Micellenious
 
 ❏ move teamworks item to here, posted July 2015
 
@@ -215,9 +211,4 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ❏ editing newsletter, posted July 2015
 
 ❏ Online store, distributing of open resources, posted July 2015
-
-
-
-
-
 
