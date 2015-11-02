@@ -59,35 +59,21 @@ Step 17. Prototype the selected solutions to test for their viability
 
 ## Potential Service/Product
 
-❏ Collaborative Biblical Language lexion(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster)
 
-❏ Technology Literacy for Majority World, posted July 2015
+# Language Technology
 
 ❏ Localized Bibledit interface(e.g. Chinese, other languages), posted Oct 2015
 
-❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015
-
-❏ Diaspora Chinese Store for Scriptural Engagement/Distribution(I heard that some Chinese stores in Vanuatu help selling vernacular Bible), posted July 2015
-
-❏ Bridging up gap for Chinese using MTT to global community(Unfortunately, Global and international community using English or other European language as the language, how can we have global Chinese community? Do people have to learned colonial language in order to participate in Bible Translation? Can some of our bilingual Chinese Christians friends bridging the language and cultural barrier between the East and West? Posted July 2015
+❏ Translating instruction for keyboarding non-Roman script, etc., posted July 2015
 
 
+❏ Support for language technology(provide training for Translation software), posted July 2015
 
-❏ Advocacy of BT/SE in Chinese diaspora ministry -- Bible Translation ministry has a rather long history in the west, SE(Scriptural Engagement) is still quite new even for English speaking world. What good if Chinese Christian translated the Bible without the right attitude, study and following the scripture. How can Scriptural Engagement be translated. Posted July, 2015, 20-22 Oct 2015(HK Mission Camp for 50+ years), Oct-Nov 2015, Jer sharing with different groups in Hong Kong, etc.
-
-❏ Global Diaspora Forum engagement(Manila, 2013) -- How can Chinese diaspora GOSP4EL contribute in the Global diaspora dialogue in the future. posted in July 2015, Connect with Lausane Group about Chinese translation for their prayer news
-
-❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015, 
-
-Good resource can be found in:
-https://www.fhl.net/main/
-
-A lot of good b/s sharing Exegetical resources in Facebook
+❏ liaison for computer support, posted July 2015
 
 
-❏ compile Jeremiah and others' writing and resources about CDL(Chinese diaspora laity), posted in July 2015, September 2015, publication LeanPub, need to spend quite significant time for formatting. Volunteer familiar with LeanPub and/or Markdown language are welcome to come.
 
-❏ Summarize and translate Jeremiah's writing into Chinese book, posted in July 2015
+# Information and Communication Technology
 
 ❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015
 
@@ -101,43 +87,50 @@ A lot of good b/s sharing Exegetical resources in Facebook
 
 ❏ MAST, posted July 2015, 
 
-❏ adapting and mapping projects, posted July 2015
 
-❏ regularly short-term engagement from Chi. Churches, posted July 2015
 
-❏ training material development, posted July 2015
 
-❏ discussion list for BT in Chinese, posted July 2015
+# Education
 
-❏ Renaming Wycliffe to something more Asian or Chinese, posted July 2015
+❏ Technology Literacy for Majority World, posted July 2015
 
-❏ engaging prayer partner, posted July 2015
+❏ simplified contextualize http://nand2tetris.org/ to rural context 1 comment, posted July 2015
 
-❏ project management training, posted July 2015
-
-❏ orientation for new teams, posted July 2015
-
-❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
-
-❏ Scriptural engagement with Chi. Diaspora near the BT projects, posted July 2015
-
-❏ Translating instruction for keyboarding non-Roman script, etc., posted July 2015
-
-❏ Support for language technology(provide training for Translation software), posted July 2015
-
-❏ liaison for computer support, posted July 2015
-
-❏ move teamworks item to here, posted July 2015
-
-❏ Scripture/Spiritual fitocracy, posted July 2015
-
-❏ MTT or local colleague internship program, posted July 2015
+❏ simplfiied contextualized Linux from sracth to Chi. rural context, posted July 2015
 
 ❏ national leadership development, posted July 2015
 
-❏ Translating newsletter, posted July 2015
+❏ rural BT/SE education/awareness program 1 comment, posted July 2015
 
-❏ editing newsletter, posted July 2015
+❏ rural technological literacy program, posted July 2015
+
+❏ MK/TCK internship program, posted July 2015
+
+# Governance and Administration
+
+❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
+
+❏ project management training, posted July 2015
+
+# Social Enterprise and Community Development
+
+
+
+
+❏ social enterprise for BT, posted July 2015
+
+❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course
+
+
+
+
+# Scriptural Translation and Engagement
+
+❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015
+
+❏ Christian Fiction for Future Scriptural engagement, posted July 2015
+
+❏ Scripture/Spiritual fitocracy, posted July 2015
 
 ❏ paraconsultant initiatives, posted July 2015
 
@@ -145,32 +138,86 @@ A lot of good b/s sharing Exegetical resources in Facebook
 
 ❏ Blog for Engaging Chinese, posted July 2015
 
-❏ Christian Fiction for Future Scriptural engagement, posted July 2015
+❏ Diaspora Chinese Store for Scriptural Engagement/Distribution(I heard that some Chinese stores in Vanuatu help selling vernacular Bible), posted July 2015
+
+❏ Bridging up gap for Chinese using MTT to global community(Unfortunately, Global and international community using English or other European language as the language, how can we have global Chinese community? Do people have to learned colonial language in order to participate in Bible Translation? Can some of our bilingual Chinese Christians friends bridging the language and cultural barrier between the East and West? Posted July 2015
+
+❏ Advocacy of BT/SE in Chinese diaspora ministry -- Bible Translation ministry has a rather long history in the west, SE(Scriptural Engagement) is still quite new even for English speaking world. What good if Chinese Christian translated the Bible without the right attitude, study and following the scripture. How can Scriptural Engagement be translated. Posted July, 2015, 20-22 Oct 2015(HK Mission Camp for 50+ years), Oct-Nov 2015, Jer sharing with different groups in Hong Kong, etc.
+
+❏ discussion list for BT in Chinese, posted July 2015
+
+❏ Scriptural engagement with Chi. Diaspora near the BT projects, posted July 2015
+
+❏ engaging prayer partner, posted July 2015
+
+❏ orientation for new teams, posted July 2015
+
+❏ MTT or local colleague internship program, posted July 2015
+
+# Exegetical Consultants
+
+❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015, 
+
+Good resource can be found in:
+https://www.fhl.net/main/
+
+A lot of good b/s sharing Exegetical resources in Facebook
+
 
 ❏ Scholar Biblical Background research project, posted July 2015
 
-❏ Online store, distributing of open resources, posted July 2015
+
+# Global Translation/networking
+
+❏ Collaborative Biblical Language lexicon(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster), a proposal will be presented by Jeremiah Chung
+
+Topic: "Collaborative Open Source Multi-regional Chinese Lexicon" 
+ International Symposium of ARTIS@HKBU 2016: Researching Collaborative Translation (7-8 April 2016).
+
+❏ Academic literature Translation project, posted July 2015
+
+❏ Blog in Chinese Bibletranslator.org (Jeremiah already http://gosp4el.blogspot.com/), posted July 2015
+
+❏ adapting and mapping projects, posted July 2015
 
 ❏ Connect with Hadavar, posted July 2015
 
-❏ rural BT/SE education/awareness program 1 comment, posted July 2015
+❏ Engaging education insitutes and Seminary, Nov 2015
 
-❏ rural technological literacy program, posted July 2015
-
-❏ social enterprise for BT, posted July 2015
-
-❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course
-
-❏ simplified contextualize http://nand2tetris.org/ to rural context 1 comment, posted July 2015
-
-❏ simplfiied contextualized Linux from sracth to Chi. rural context, posted July 2015
-
-❏ MK/TCK internship program, posted July 2015
-
-❏ Translation project, posted July 2015
+potential assignment for Seminary students in various Seminary, contacted Taiwan, Hong Kong and Malaysia.
 
 ❏ Engage PBT and WO(Taiwan), posted July 2015
 
+
+# Research and Development
+
+❏ Global Diaspora Forum engagement(Manila, 2013) -- How can Chinese diaspora GOSP4EL contribute in the Global diaspora dialogue in the future. posted in July 2015, Connect with Lausane Group about Chinese translation for their prayer news
+
+❏ compile Jeremiah and others' writing and resources about CDL(Chinese diaspora laity), posted in July 2015, September 2015, publication LeanPub, need to spend quite significant time for formatting. Volunteer familiar with LeanPub and/or Markdown language are welcome to come.
+
+❏ Summarize and translate Jeremiah's writing into Chinese book, posted in July 2015
+
 ❏ MVP -- minimal viable product, posted July 2015
 
-❏ Blog in Chinese Bibletranslator.org (Jeremiah already http://gosp4el.blogspot.com/), posted July 2015
+# Training
+
+❏ regularly short-term engagement from Chi. Churches, posted July 2015
+
+❏ training material development, posted July 2015
+---
+
+#Micellenious
+
+❏ move teamworks item to here, posted July 2015
+
+❏ Translating newsletter, posted July 2015
+
+❏ editing newsletter, posted July 2015
+
+❏ Online store, distributing of open resources, posted July 2015
+
+
+
+
+
+
