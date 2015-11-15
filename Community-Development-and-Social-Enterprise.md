@@ -18,5 +18,12 @@ The following books/literature by Kee Chi Hing
 《殺死你的不是改變：人生下半場要思考的六個問題》，作者：紀治興、黃大業, 出版社：印象文字, 出版日期：2014-9, 港幣定價：$88,
 系列：Passion in Press, ISBN：9789624574913, 頁數：200, 大小：165*200
 
+#Ideas and Implementation of CD and SE in Rural Context
+## Issues
+1. The price of agricultural products drop significant after hard labor because the supply increasing dramatically with many people planting the same thing without awareness of the change of market, planning and coordination.
+
+
+
+
 
 #Online Resources
