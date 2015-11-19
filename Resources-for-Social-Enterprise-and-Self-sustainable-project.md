@@ -9,6 +9,6 @@ Here are some SE kick-start learning for Cantonese speaker. Thank you for Mr. Ke
 (4) in Sep 25-27, there will be a Social Enterprise World Forum in HK, some of the sessions will cover the social impact measurement.
 
 --
-#Web site of SE resources:#
+##Web site of SE resources:
 
 https://unltd.org.uk/news/resources/
