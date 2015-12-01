@@ -4,7 +4,7 @@
 
 ❏ Cloning and contextualized Door43 in global Chinese context, posted July 2015
 
-❏ Contextualized WA in global Chiense context, posted July 2015
+❏ Contextualized WA in global Chinese context, posted July 2015
 
 ❏ Modularized BT process for outsourcing to volutneers, posted July 2015
 
