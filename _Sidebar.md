@@ -1,6 +1,6 @@
 # [Language Technology](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Language-Technology)
 
-# [Information and Communication Technology](https://github.com/GOSP4EL/wiki/information-and-communication-technology)
+# [Information and Communication Technology](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Information-and-Communication-Technology)
 
 # Education
 
