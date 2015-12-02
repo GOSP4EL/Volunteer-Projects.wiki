@@ -106,6 +106,8 @@ Step 17. Prototype the selected solutions to test for their viability
 
 ❏ MK/TCK internship program, posted July 2015
 
+❏ Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)
+
 ## Governance and Administration
 
 ❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
@@ -211,4 +213,3 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ❏ editing newsletter, posted July 2015
 
 ❏ Online store, distributing of open resources, posted July 2015
-
