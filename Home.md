@@ -106,7 +106,9 @@ Step 17. Prototype the selected solutions to test for their viability
 
 ❏ MK/TCK internship program, posted July 2015
 
-❏ Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)
+❏ Curriculum Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)
+
+❏ Education Consultation Support from educators and teachers of Global Chinese churches
 
 ## Governance and Administration
 
