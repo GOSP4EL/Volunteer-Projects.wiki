@@ -1,4 +1,4 @@
-Look for courses in Memrise.com.
+Look for courses in https://www.memrise.com/
 
 Look for falshcard in http://ankisrs.net/
 
