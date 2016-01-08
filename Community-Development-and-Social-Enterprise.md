@@ -30,6 +30,8 @@ The following books/literature by Kee Chi Hing
 
 ##Business As Mission(**BAM**)
 
+https://www.wikibam.com/wiki/Main_Page
+
 http://businessasmission.com
 
 www.matstunehag.com
@@ -47,3 +49,4 @@ www.transformatinalsme.org
 www.theologyofwork.com
 
 https://b4blessing.com
+
