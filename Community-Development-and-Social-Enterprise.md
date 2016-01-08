@@ -34,8 +34,12 @@ www.matstunehag.com
 
 www.b4t.org
 
-www.tbnetwork.orgwww.understandbam.comwww.partnersworldwide.org
+www.tbnetwork.orgwww.understandbam.com
 
-www.transformatinalsme.orgwww.theologyofwork.com
+www.partnersworldwide.org
+
+www.transformatinalsme.org
+
+www.theologyofwork.com
 
 https://b4blessing.com
