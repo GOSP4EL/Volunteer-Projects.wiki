@@ -28,7 +28,7 @@ The following books/literature by Kee Chi Hing
 
 #Online Resources
 
-http://businessasmission.com/
+http://businessasmission.com
 
 www.matstunehag.com
 
