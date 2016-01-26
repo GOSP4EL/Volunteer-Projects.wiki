@@ -66,7 +66,9 @@ The recorded videos, presentation slides, and resources from our 8 session
 
 http://nflrc.hawaii.edu/events/view/80/
 
+Other resources:
 
+http://nflrc.hawaii.edu/
 
 
 
