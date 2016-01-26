@@ -16,9 +16,17 @@ b. through language learning
 
 #Issues
 
-##Pragmatic but what is the ideological concern
+1. What is the ideological concern: government policy, influence to ecology of the current education system
 
-What is a project of life? What is the purpose of life?
+1. What is a project of life? What is the purpose of life?
+
+2. Education need to be within the political boundary?
+
+3. Accredit education through the success of the product?
+
+4. What competence and condition to make PBTET success?
+
+
 
 
 #Potential Projects
@@ -42,6 +50,8 @@ What is a project of life? What is the purpose of life?
 6. Development technology, educators and education at the same time for the purpose
 
 7. Is education a kind of technology?
+
+8. Open Source and public collaboration allow high transparency to keep track of the students participation and performance? Those data can feed in the Big Data bank as global research for Education. curriculum and other disciplines?
 
 
 
