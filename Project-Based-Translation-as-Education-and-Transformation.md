@@ -21,8 +21,27 @@ b. through language learning
 What is a project of life? What is the purpose of life?
 
 
-#Potential Issues
+#Potential Projects
 
+1. Deurbanization of the minority language group by translate and empower literacy -- to train Uni graduate from minority to go back to their home community to train them with the technology, translation and technology
+
+
+
+#Reflection
+
+1. Project = Mission oriented life and Purpose driven life
+
+2. What ideology or core Values behind: sharing, pragmatic, user driven, community based?
+
+3. What is the role of teacher/facilitator?
+
+4. Concern of classroom management shifts to the dynamics of politics and administration within the learner community? 
+
+5. Focus on others with global and social concern can be a good start
+
+6. Development technology, educators and education at the same time for the purpose
+
+7. Is education a kind of technology?
 
 
 
