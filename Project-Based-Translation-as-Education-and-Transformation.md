@@ -14,11 +14,14 @@ b. through language learning
 
 4. The competency of the technology and/or literacy users
 
-#Issue
+#Issues
 
 ##Pragmatic but what is the ideological concern
 
 What is a project of life? What is the purpose of life?
+
+
+#Potential Issues
 
 
 
