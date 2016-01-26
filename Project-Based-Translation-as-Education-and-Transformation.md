@@ -28,11 +28,14 @@ b. through language learning
 
 
 
-
 #Potential Projects
 
 1. Deurbanization of the minority language group by translate and empower literacy -- to train Uni graduate from minority to go back to their home community to train them with the technology, translation and technology
 
+2. Elderly literacy and technical literacy program and regional Chinese(e.g. Teochew) Scriptural Engagement in Hong Kong and other big cities
+
+3. Minority Translation services and projects in Hong Kong  - Translingual http://www.hk-translingual.com/new/en/
+Can this apply to different part of the world?
 
 
 #Reflection
