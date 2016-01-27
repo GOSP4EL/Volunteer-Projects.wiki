@@ -8,7 +8,7 @@
 
 ##What languages and in what level of proficiency need to acquire?
 
-##What kind of commitment and how many man-hours required? 
+##What kind of commitment and how many man-hours required? Time Frame?
 
 ##where can volunteers find training resources and tools?
 
