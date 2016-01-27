@@ -20,7 +20,7 @@
 
 ##How will the project be evaluated?
 
-#How to start?
+##How to start?
 
-#Whom to contact?
+##Whom to contact?
 
