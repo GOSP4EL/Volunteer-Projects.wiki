@@ -9,3 +9,7 @@ http://www.sil.org/resources/software_fonts
 Writing System and Non Roman Script resources:
 
 http://scriptsource.org/
+
+Natural Language processing with R Language
+
+https://cran.r-project.org/web/views/NaturalLanguageProcessing.html
