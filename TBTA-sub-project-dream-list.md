@@ -31,4 +31,10 @@
 
 ##Automatic Data Report and Representation for the progress of different projects and their outcome 
 
+#Marketing Strategy
+
+##Evaluate our use of facebook or other potential social network
+
+##Newsletters
+
 
