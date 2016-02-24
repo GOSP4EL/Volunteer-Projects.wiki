@@ -4,7 +4,13 @@ I would also like to know any open source corpus of any translation or original 
 
 #Bibliography for NLP
 ----
-Paper suggested by Vincent
+Paper uploaded by Michael Carl
+
+https://cbs.academia.edu/MichaelCarl
+
+I(JChung) especially like his work in post editing.
+
+Paper suggested by Vincent Luk
 
 http://papers.nips.cc/paper/5346-sequence-to-sequence-learning-with-neural-networks.pdf
 
