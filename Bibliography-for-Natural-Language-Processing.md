@@ -12,6 +12,7 @@ http://spectrum.ieee.org/computing/software/the-neural-network-that-remembers
 
 
 The following messy data suggested by JChung
+
 @book{bird_natural_2009,
 	address = {Beijing ; Cambridge Mass.},
 	edition = {1 edition},
