@@ -8,6 +8,11 @@ Ethnomusicology and ethnoart is relatively new to some of the cross-cultural wor
 
 Pleas contact jeremiah_chung@hotmail.com or jc@thebibletranslatorsassistant.org, if you would like to post your need or your resolution of the needs here.
 
+#Free Course
+
+https://www.coursera.org/learn/arts-culture-strategy/
+
+
 #Need
 
 ###pianist played musics and record in media file for mixing
