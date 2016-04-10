@@ -6,7 +6,7 @@ They need some technical help and they cannot afford expensive equipment, tools 
 
 Ethnomusicology and ethnoart is relatively new to some of the cross-cultural workers and organization. I wish this platform can advocate ethnoart for ethno minority, share open source resources and matching the ethnomusic and ethnoart need of the and volunteer provider for such services.
 
-Pleas contact jeremiah_chung@hotmail.com or jc@thebibletranslatorsassistant.org, if you would like to post your need or your resolution of the needs here.
+Pleas contact jeremiah_chung@hotmail.com or jc@thebibletranslatorsassistant.org, if you would like to post your need, share resources or your resolution of the needs here.
 
 #Free Course
 
