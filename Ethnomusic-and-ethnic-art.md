@@ -32,4 +32,10 @@ http://www.audacityteam.org/
 ###JianPu in Unicode
 http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=CipherMusic
 
+#Community
+
+####Face book community
+EthnoArts(Public group)
+https://www.facebook.com/groups/293903130873/
+
 
