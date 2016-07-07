@@ -13,3 +13,6 @@ http://scriptsource.org/
 Natural Language processing with R Language
 
 https://cran.r-project.org/web/views/NaturalLanguageProcessing.html
+
+Chinese Natural Language Processing and Speech Processing
+http://nlp.stanford.edu/projects/chinese-nlp.shtml
