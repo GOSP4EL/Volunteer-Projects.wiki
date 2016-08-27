@@ -2,15 +2,15 @@
 
 # [Information and Communication Technology](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Information-and-Communication-Technology)
 
-# [Education]
+# [Education](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Project-Based-Translation-as-Education-and-Transformation)
 
-# [Governance and Administration]
+# [Strategy for GOSP4EL](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Strategy-for-GOSP4EL)
 
 # [Social Enterprise and Community Development](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Community-Development-and-Social-Enterprise)
 
-# [Scriptural Translation]
+# [Learning Biblical Languages](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Resources-for-Learning-Biblical-Languages)
 
-# [Exegetical Consultants]
+# [Community Development](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Community-Development-and-Social-Enterprise)
 
 # [Global Translation](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Global-Translation-Resources)
 
