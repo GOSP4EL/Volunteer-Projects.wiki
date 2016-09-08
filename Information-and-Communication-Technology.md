@@ -1,6 +1,8 @@
 ❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015
 
-❏ China based Technical suppliers and trading for BT project, posted July 2015
+❏ China based Technical suppliers and trading for BT or Scriptural Engagement project, posted July 2015
+
+Update: August 2016, Jeremiah connected with someone from S. Asia and explore the opportunity to connect with E. Asia supplier for MP3 or MP4 players. Please contact Jeremiah for more information.
 
 ❏ Cloning and contextualized Door43 in global Chinese context, posted July 2015
 
