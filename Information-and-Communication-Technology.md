@@ -10,4 +10,4 @@ Update: August 2016, Jeremiah connected with someone from S. Asia and explore th
 
 ❏ Modularized BT process for outsourcing to volutneers, posted July 2015
 
-❏ MAST, posted July 2015, 
+❏ MAST, posted July 2015, Update: April 2016 in South Asia and other times, Jeremiah was able to observe and participate in consultation for MAST and realize the different methodology for translation consultation. In addition, Jeremiah was coaching other consultants in another country in S. Asia. Comparing with Jeremiah's pass experience with his Wycliffe/SIL experience, the limitation of knowledge and competence in linguistics, local language, language of wider communication and culture for other tongue translators or colleagues could be a concern.
