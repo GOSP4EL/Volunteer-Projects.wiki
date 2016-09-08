@@ -2,7 +2,7 @@
 
 # [Information and Communication Technology](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Information-and-Communication-Technology)
 
-# [Education](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Project-Based-Translation-as-Education-and-Transformation)
+# [Translation as Education](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Project-Based-Translation-as-Education-and-Transformation)
 
 # [Strategy for GOSP4EL](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Strategy-for-GOSP4EL)
 
