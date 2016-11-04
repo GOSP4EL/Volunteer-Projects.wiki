@@ -34,76 +34,84 @@ Step 5. Describe the ideal world in the absence of the problem <br />
 
 Step 6. Reconsider your statement of the problem and ask what strategies may best achieve 
 your goals<br />
-步骤 6.重新考虑你对问题的陈述以及询问达到目标的最好策略<br />
+步骤 6.重新考虑你对问题的陈述以及询问什么是达到目标的最好策略<br />
 
-Step 7. Prioritize and narrow the range of your intended beneficiaries 
+Step 7. Prioritize and narrow the range of your intended beneficiaries <br />
+步骤 7. 优先处理并缩小您预期受益人的范围<br />
 
-Step 8. Identify the beneficiaries’ needs 
+Step 8. Identify the beneficiaries’ needs <br />
+步骤 8. 确定受益者的需求<br />
 
-Step 9. Learn whether other organizations are addressing the problem effectively 
+Step 9. Learn whether other organizations are addressing the problem effectively <br />
+步骤 9. 了解是否有其它组织正在有效地忙于这个问题<br />
 
-### Frame the Problem 
+### Frame the Problem <br />
+### 提出问题<br />
 
-Step 10. Articulate and prioritize the needs that you will address 
+Step 10. Articulate and prioritize the needs that you will address <br />
+步骤 10. 阐明你需要解决的并确定其优先级<br />
 
-### Solve the Problem 
+### Solve the Problem <br />
+### 解决问题<br />
 
 Step 11. Revisit key stakeholders to understand their motivations, behaviors, and needs and 
-the systems in which they operate 
+the systems in which they operate <br />
+步骤 11.重新审视关键利益相关者，以了解他们的动机，行为,需求和他们的操作的系统<br />
 
-Step 12. Identify barriers to moving from the present state to the ideal state
+Step 12. Identify barriers to moving from the present state to the ideal state<br />
+步骤 12. 确定从现状到理想状态的障碍<br />
 
 Step 13. Articulate “design mandates” and posit strategies that could transcend barriers, 
-address needs, and facilitate change  
+address needs, and facilitate change  <br />
 
-Step 14. Brainstorm questions emerging from the design mandate 
+Step 14. Brainstorm questions emerging from the design mandate <br />
 
-Step 15. Select several promising strategies from those generated  
+Step 15. Select several promising strategies from those generated  <br />
 
-Step 16. Turn the selected strategies into logic models and compare them to one another 
+Step 16. Turn the selected strategies into logic models and compare them to one another <br />
 
-### Implement, Observe, Learn, and Evaluate  
+### Implement, Observe, Learn, and Evaluate  <br />
 
-Step 17. Prototype the selected solutions to test for their viability 
-
-
-
-
-
-# Potential Service/Product
-
-
-## Language Technology
-
-❏ Localized Bibledit interface(e.g. Chinese, other languages), posted Oct 2015
-
-❏ Translating instruction for keyboarding non-Roman script, etc., posted July 2015
-
-
-❏ Support for language technology(provide training for Translation software), posted July 2015
-
-❏ liaison for computer support, posted July 2015
-
-
-
-## Information and Communication Technology
-
-❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015
-
-❏ China based Technical suppliers and trading for BT project, posted July 2015
-
-❏ Cloning and contextualized Door43 in global Chinese context, posted July 2015
-
-❏ Contextualized WA in global Chiense context, posted July 2015
-
-❏ Modularized BT process for outsourcing to volutneers, posted July 2015
-
-❏ MAST, posted July 2015, 
+Step 17. Prototype the selected solutions to test for their viability <br />
 
 
 
 
-## Education
+
+# Potential Service/Product<br />
+
+
+## Language Technology<br />
+
+❏ Localized Bibledit interface(e.g. Chinese, other languages), posted Oct 2015<br />
+
+❏ Translating instruction for keyboarding non-Roman script, etc., posted July 2015<br />
+
+
+❏ Support for language technology(provide training for Translation software), posted July 2015<br />
+
+❏ liaison for computer support, posted July 2015<br />
+
+
+
+## Information and Communication Technology<br />
+
+❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015<br />
+
+❏ China based Technical suppliers and trading for BT project, posted July 2015<br />
+
+❏ Cloning and contextualized Door43 in global Chinese context, posted July 2015<br />
+
+❏ Contextualized WA in global Chiense context, posted July 2015<br />
+
+❏ Modularized BT process for outsourcing to volutneers, posted July 2015<br />
+
+❏ MAST, posted July 2015, <br />
+
+
+
+
+## Education<br />
 
 ❏ Technology Literacy for Majority World, posted July 2015
 
