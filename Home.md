@@ -1,12 +1,16 @@
 #Welcome to GOSP4EL Global Open Source Projects for Evangelical Laities
-#欢迎来到为福音信徒创建的GOSP4EL全球开放源代码项目
+#欢迎来到为福音信徒创建的GOSP4EL全球开源项目
 # the Volunteer-Projects wiki!
+#志愿者项目介绍！
 
-Here is a list of projects that you can initiate, contribute and pray about it ....
-Since I am interested in engagement Chinese Diaspora Evangelical Laities, I would appreciate if someone can help translate some of these projects into Chinese or help cleaning up English. 
+Here are a list of projects that you can initiate, contribute and pray about them ....
+右边有一系列你可以发起，贡献或者祷告的项目
+Since I am interested in engaging in Chinese Diaspora Evangelical Laities, I would appreciate if someone can help translate some of these projects into Chinese or help cleaning up English. 
+由于我对从事中国福音传播感兴趣，如果有人可以帮助将这些项目翻译成中文或帮助修改英语病句，我将非常感激。
 How can we deal with ideas and potential Service/Product? We may consider the 17 steps of
 "Problem Solving, Human-Centered Design, and Strategic Processes" by 
 Paul Brest, Nadia Roumani, and Jason Bade.
+我们如何处理想法和潜在的服务/产品？ 我们可以考虑由Paul Brest，Nadia Roumani和Jason Bade提出的以“解决问题，以人为中心的设计和战略过程”为中心的17个步骤
 The 17 steps are:
 ### Define The Problem 
 
