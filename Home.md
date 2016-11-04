@@ -10,23 +10,31 @@ Since I am interested in engaging in Chinese Diaspora Evangelical Laities, I wou
 How can we deal with ideas and potential Service/Product? We may consider the 17 steps of
 "Problem Solving, Human-Centered Design, and Strategic Processes" by 
 Paul Brest, Nadia Roumani, and Jason Bade.<br />
-我们如何处理想法和潜在的服务/产品？ 我们可以考虑由Paul Brest，Nadia Roumani和Jason Bade提出的以“解决问题，以人为中心的设计和战略过程”为中心的17个步骤<br />
-The 17 steps are:
-### Define The Problem 
+我们如何处理想法和潜在的服务/产品？ 我们可以考虑由Paul Brest，Nadia Roumani和Jason Bade提出的以“解决问题，以人为中心的设计和战略过程”为中心的17个步骤。<br />
+The 17 steps are:<br />
+这17个步骤是：<br />
+### Define The Problem <br />
+### 定义问题<br />
 
-Step 1. Describe the problem 
+Step 1. Describe the problem <br />
+步骤 1.描述问题<br />
 
 Step 2. Identify the relevant stakeholders, understand their motivations and behaviors, and 
-understand the systems in which they operate  
+understand the systems in which they operate  <br />
+步骤 2.确定相关利益相关者，了解他们的动机和行为，以及他们操作的系统<br />
 
-Step 3. Identify whose problem it is—i.e., who are the potential beneficiaries of a solution  
+Step 3. Identify whose problem it is—i.e., who are the potential beneficiaries of a solution  <br />
+步骤 3. 确定是谁的问题，即谁是解决问题的潜在受益者<br />
 
-Step 4. Describe why the problem is important to the decision maker
+Step 4. Describe why the problem is important to the decision maker<br />
+步骤 4. 将这个问题重要的原因解释给决策者听<br />
 
-Step 5. Describe the ideal world in the absence of the problem 
+Step 5. Describe the ideal world in the absence of the problem <br />
+步骤 5. 描述问题被解决后的理想世界<br />
 
 Step 6. Reconsider your statement of the problem and ask what strategies may best achieve 
-your goals. 
+your goals<br />
+步骤 6.重新考虑你对问题的陈述以及询问达到目标的最好策略<br />
 
 Step 7. Prioritize and narrow the range of your intended beneficiaries 
 
