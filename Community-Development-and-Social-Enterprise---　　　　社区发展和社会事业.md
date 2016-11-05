@@ -47,6 +47,11 @@ The price of agricultural products drop significant after hard labor because the
 #Online Resources<br/ >
 #在线资源<br/ >
 
+Open Source China GIS(Geo－Information system)<br/ >
+开源的中国地理信息项目
+
+http://www.oschina.net/project/tag/78/gis
+
 ##Business As Mission(**BAM**)<br/ >
 #商业使命<br/ >
 https://www.wikibam.com/wiki/Main_Page
