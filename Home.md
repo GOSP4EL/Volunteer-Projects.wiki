@@ -1,7 +1,7 @@
 #Welcome to GOSP4EL Global Open Source Projects for Evangelical Laities
-#欢迎来到为福音信徒创建的GOSP4EL全球开源项目
+#欢迎来到为福音信徒创建的GOSP4EL全球开源福音项目
 #the Volunteer-Projects wiki!
-#志愿者项目介绍！
+# 志愿者项目介绍
 
 Here are a list of projects that you can initiate, contribute and pray about them ....<br />
 右边有一系列你可以发起，贡献或者祷告的项目<br />
@@ -147,12 +147,14 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏ Education Consultation Support from educators and teachers of Global Chinese churches
 
 ## Governance and Administration
+##
 
 ❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
 
 ❏ project management training, posted July 2015
 
 ## Social Enterprise and Community Development
+##
 
 
 ❏ social enterprise for BT, posted July 2015
@@ -161,6 +163,7 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 
 
 ## Scriptural Translation and Engagement
+##
 
 ❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015
 
@@ -191,6 +194,7 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏ MTT or local colleague internship program, posted July 2015
 
 ## Exegetical Consultants
+##
 
 ❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015, 
 
@@ -225,6 +229,7 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 
 
 ❏ Engage PBT(pioneer bible translation) and WO(Wycliffe Office in Taiwan), posted July 2015
+
 ❏ 从事圣经翻译开发和威克里夫圣经翻译会台湾分会, 2015年7月发布
 
 
@@ -232,9 +237,11 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ## 研究与开发
 
 ❏ Global Diaspora Forum engagement(Manila, 2013) -- How can Chinese diaspora GOSP4EL contribute in the Global diaspora dialogue in the future. posted in July 2015, Connect with Lausane Group about Chinese translation for their prayer news
+
 ❏ 全球散居论坛参与（马尼拉，2013） - 中国侨民GOSP4EL如何在未来的全球散居群体对话中作出贡献。 发表在2015年7月，连接与Lausane集团关于他们的祷告新闻的中文翻译。
 
 ❏ compile Jeremiah and others' writing and resources about CDL(Chinese diaspora laity), posted in July 2015, September 2015, publication LeanPub, need to spend quite significant time for formatting. Volunteer familiar with LeanPub and/or Markdown language are welcome to come.
+
 ❏ 编译耶利米和他人的写作资源的CDL（华人信徒），2015年7月和8月发布，leanpub（leanpub电子书出版发布平台），需要花费相当可观的时间格式。志愿者熟悉leanpub和/或减价的语言来。
 
 ❏ Summarize and translate Jeremiah's writing into Chinese book, posted in July 2015
@@ -246,10 +253,12 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ## Training
 ## 培训
 
-❏ regularly short-term engagement from Chi. Churches, posted July 2015
+❏ regularly short-term engagement from Chi. Churches, posted July 2015 
+
 ❏ 经常参加中国教会的短期培训，2015年7月发布
 
-❏ training material development, posted July 2015
+❏ training material development, posted July 2015 
+
 ❏ 培训资料的开发，2015年7月发布
 
 ---
@@ -266,5 +275,5 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ❏ editing newsletter, posted July 2015
 ❏ 编辑信件，2015年7月
 
-❏ Online store, distributing of open resources, posted July 2015
+❏ Online store, distributing of open resources, posted July 2015<br />
 ❏ 网店，开放资源的发布，2015年7月发布
