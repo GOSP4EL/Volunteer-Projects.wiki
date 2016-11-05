@@ -4,3 +4,8 @@ How to VPN?
 
 How to GitHub?
 
+How to localize into Chinese?
+
+Omega-T is a tool for Computer Aid Translation?
+
+
