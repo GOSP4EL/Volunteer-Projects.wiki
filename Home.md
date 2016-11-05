@@ -63,38 +63,47 @@ Step 12. Identify barriers to moving from the present state to the ideal state<b
 
 Step 13. Articulate “design mandates” and posit strategies that could transcend barriers, 
 address needs, and facilitate change  <br />
+第13步.表达“设计任务”和定位策略，可以跨越障碍，解决需求，并促进变革<br />
 
 Step 14. Brainstorm questions emerging from the design mandate <br />
+第14步.从设计任务出发讨论新的问题<br />
 
 Step 15. Select several promising strategies from those generated  <br />
+第15步.接着选择几个讨论产生的有前途的战略<br />
 
 Step 16. Turn the selected strategies into logic models and compare them to one another <br />
+第16步.将选定的策略转换为逻辑模型，并将其与其他策略进行比较<br />
 
 ### Implement, Observe, Learn, and Evaluate  <br />
+### 实施，观察，学习和评估<br />
 
 Step 17. Prototype the selected solutions to test for their viability <br />
-
+第17步.还原选定的解决方案去测试它们的可行性<br />
 
 
 
 
 # Potential Service/Product<br />
-
+#潜在的服务／产品<br />
 
 ## Language Technology<br />
+## 语言技术<br />
 
 ❏ Localized Bibledit interface(e.g. Chinese, other languages), posted Oct 2015<br />
+❏ 圣经语言的本地化接入(例如中文，或其他语言),2015年10月<br />
 
 ❏ Translating instruction for keyboarding non-Roman script, etc., posted July 2015<br />
-
+❏键盘非罗马字母等的翻译指令，2015年7月<br />
 
 ❏ Support for language technology(provide training for Translation software), posted July 2015<br />
+❏语言技术方面可提供的帮助（提供翻译软件培训），2015年7月<br />
 
 ❏ liaison for computer support, posted July 2015<br />
-
+❏联络计算机支持，2015年7月<br />
 
 
 ## Information and Communication Technology<br />
+##信息与通信技术<br />
 
 ❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015<br />
 
