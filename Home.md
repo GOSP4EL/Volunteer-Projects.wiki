@@ -131,72 +131,73 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏ Technology Literacy for Majority World, posted July 2015
 ❏ 世界技术文化，2015年7月发布
 
-❏ simplified contextualize http://nand2tetris.org/ to rural context 1 comment, posted July 2015
+❏ simplified contextualize http://nand2tetris.org/ to remote context 1 comment, posted July 2015
 ❏ 简化的背景（http://nand2tetris.org/） ，2015年7月发布
 
-❏ simplfiied contextualized Linux from sracth to Chi. rural context, posted July 2015
-❏，2015年7月发布
+❏ simplfiied contextualized Linux from sracth to Chi. remote context, posted July 2015
+❏ 中国偏远地区背景下，2015年7月发布
 
 ❏ national leadership development, posted July 2015
-❏全国性领袖发展，2015年7月发布
+❏ 全国性领袖发展，2015年7月发布
 
-❏ rural BT/SE education/awareness program 1 comment, posted July 2015
-❏圣经翻译，2015年7月发布
+❏ remote BT（Bible Translation）/SE education/awareness program 1 comment, posted July 2015
+❏ 偏远地区的圣经翻译，2015年7月发布
 
-❏ rural technological literacy program, posted July 2015
-❏，2015年7月发布
+❏ remote technological literacy program, posted July 2015
+❏ 偏远地区的扫盲计划，2015年7月发布
 
 ❏ MK/TCK internship program, posted July 2015
-❏，2015年7月发布
+❏ 宣教士的子女，2015年7月发布
 
 ❏ Curriculum Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)
-❏
+❏ 中国的家庭教育课程的补充和圣经的核心价值（特别是移动的家庭）
 
 ❏ Education Consultation Support from educators and teachers of Global Chinese churches
+❏ 全球华人教会教育与教师咨询支持
 
 ## Governance and Administration
 ## 治理和管理
 
 ❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
-❏，2015年7月发布
+❏ 解决冲突（例如：为全球或跨文化团队），2015年7月发布
 
 ❏ project management training, posted July 2015
-❏，2015年7月发布
+❏ 项目管理培训，2015年7月发布
 
 ## Social Enterprise and Community Development
 ## 社区企业和社区管理
 
 
 ❏ social enterprise for BT, posted July 2015
-❏，2015年7月发布
+❏ 圣经翻译的社会企业，2015年7月发布
 
 ❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course
-❏，2015年7月发布
+❏ 圣经翻译的社会企业，2015年7月发布，2015年10月Jeremiah和他的妻子一起授课
 
 
 ## Scriptural Translation and Engagement
 ##圣经的翻译和参与
 
 ❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015
-❏，2015年7月发布
+❏ MTT-正在进行的程序，2015年7月发布
 
 ❏ Christian Fiction for Future Scriptural engagement, posted July 2015
 ❏，2015年7月发布
 
 ❏ Scripture/Spiritual fitocracy, posted July 2015
-❏，2015年7月发布
+❏ 圣经，2015年7月发布
 
 ❏ paraconsultant initiatives, posted July 2015
 ❏，2015年7月发布
 
 ❏ Chinese Biblical Scholar Engagement, posted July 2015
-❏，2015年7月发布
+❏ 中国圣经学者的参与，2015年7月发布
 
 ❏ Blog for Engaging Chinese, posted July 2015
-❏，2015年7月发布
+❏ 服务中国人的博客，2015年7月发布
 
 ❏ Diaspora Chinese Store for Scriptural Engagement/Distribution(I heard that some Chinese stores in Vanuatu help selling vernacular Bible), posted July 2015
-❏，2015年7月发布
+❏ 海外华人/经销店（我听说在瓦努阿图，一些中国商店帮卖白话圣经） ，2015年7月发布
 
 ❏ Bridging up gap for Chinese using MTT to global community(Unfortunately, Global and international community using English or other European language as the language, how can we have global Chinese community? Do people have to learned colonial language in order to participate in Bible Translation? Can some of our bilingual Chinese Christians friends bridging the language and cultural barrier between the East and West? Posted July 2015
 ❏，2015年7月发布
@@ -206,16 +207,16 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 
 
 ❏ discussion list for BT in Chinese, posted July 2015
-❏，2015年7月发布
+❏ 中文圣经翻译的讨论列表，2015年7月发布
 
 ❏ Scriptural engagement with Chi. Diaspora near the BT projects, posted July 2015
 ❏，2015年7月发布
 
 ❏ engaging prayer partner, posted July 2015
-❏，2015年7月发布
+❏ 吸引祷告伙伴，2015年7月发布
 
 ❏ orientation for new teams, posted July 2015
-❏，2015年7月发布
+❏ 新团队的定位，2015年7月发布
 
 ❏ MTT or local colleague internship program, posted July 2015
 ❏，2015年7月发布
@@ -224,42 +225,46 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ## 解经顾问
 
 ❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015, 
-❏，2015年7月发布
+❏ 中国用户协同注释书目，2015年7月发布
 
-Good resource can be found in:
-https://www.fhl.net/main/
+Good resource can be found in:https://www.fhl.net/main/
+可以在https://www.fhl.net/main/找到优质资源
 
 A lot of good b/s sharing Exegetical resources in Facebook
-
+许多好的圣经翻译资源在Facebook共享
 
 ❏ Scholar Biblical Background research project, posted July 2015
-❏，2015年7月发布
+❏ 圣经背景研究项目，2015年7月发布
 
 
 ## Global Translation/networking
 ## 全球（网络）翻译
 
 ❏ Collaborative Biblical Language lexicon(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster), a proposal will be presented by Jeremiah Chung
+❏ 协同圣经语言词典（中国，与区域变化：大陆、台湾、香港的…不同的集群），建议将被Jeremiah Chung提出
 
 Topic: "Collaborative Open Source Multi-regional Chinese Lexicon" 
  International Symposium of ARTIS@HKBU 2016: Researching Collaborative Translation (7-8 April 2016).
+主题：“合作开源多区域汉语词典”
+
 
 ❏ Academic literature Translation project, posted July 2015
-❏，2015年7月发布
+❏ 学术文献翻译项目，2015年7月发布
 
 ❏ Blog in Chinese Bibletranslator.org (Jeremiah already http://gosp4el.blogspot.com/), posted July 2015
-❏，2015年7月发布
+❏ 写一个中文圣经翻译的博客（Jeremiah 已经写了一个，它的网址是http://gosp4el.blogspot.com/），2015年7月发布
 
 ❏ adapting and mapping projects, posted July 2015
-❏，2015年7月发布
+❏ ，2015年7月发布
 
 ❏ Connect with Hadavar, posted July 2015
-❏，2015年7月发布
+❏ 与Hadavar联系，2015年7月发布
 
-❏ Engaging education insitutes and Seminary, Nov 2015
+❏ Engaging education insitutes and Seminary, Nov 2015<br />
+   教育机构和神学院的开办，2015年11月开办
 
-potential assignment for Seminary students in various Seminary, contacted Taiwan, Hong Kong and Malaysia.
-
+potential assignment for Seminary students in various Seminary, contacted Taiwan, Hong Kong and Malaysia.<br />
+在不同的地区，有台湾、香港和马来西亚。
 
 ❏ Engage PBT(pioneer bible translation) and WO(Wycliffe Office in Taiwan), posted July 2015<br />
 ❏ 从事圣经翻译开发和威克里夫圣经翻译会台湾分会, 2015年7月发布
@@ -272,10 +277,10 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ❏ 全球散居论坛参与（马尼拉，2013） - 中国侨民GOSP4EL如何在未来的全球散居群体对话中作出贡献。 发表在2015年7月，连接与Lausane集团关于他们的祷告新闻的中文翻译。
 
 ❏ compile Jeremiah and others' writing and resources about CDL(Chinese diaspora laity), posted in July 2015, September 2015, publication LeanPub, need to spend quite significant time for formatting. Volunteer familiar with LeanPub and/or Markdown language are welcome to come.<br />
-❏ 编译耶利米和他人的写作资源的CDL（华人信徒），2015年7月和8月发布，leanpub（leanpub电子书出版发布平台），需要花费相当可观的时间格式。志愿者熟悉leanpub和/或减价的语言来。
+❏ 编译Jeremiah和他人的写作资源的CDL（华人信徒），2015年7月和8月发布，leanpub（leanpub电子书出版发布平台），需要花费相当可观的时间格式。志愿者熟悉leanpub和/或减价的语言来。
 
 ❏ Summarize and translate Jeremiah's writing into Chinese book, posted in July 2015<br />
-❏ 总结和翻译耶利米的写作加入中文圣经里，2015年7月发布
+❏ 总结和翻译Jeremiah的写作加入中文圣经里，2015年7月发布
 
 ❏ MVP -- minimal viable product, posted July 2015<br />
 ❏ MVP -- 小型的可行性产品，2015年7月发布
