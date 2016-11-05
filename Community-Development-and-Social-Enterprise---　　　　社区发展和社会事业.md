@@ -29,6 +29,12 @@ http://www.social-enterprises.gov.hk/tc/info-pub/publications.html<br/ >
 出版社：印象文字　ISBN：9789624574913<br/ >
 价格HK $ 88.00<br/ >
 
+Look for courses in https://www.memrise.com/<br/ >
+
+Look for falshcard in http://ankisrs.net/<br/ >
+
+中文希伯来语学习资源 http://www.palgemayim.net/<br/ >
+
 #Ideas and Implementation of CD and SE in Rural Context<br/ >
 农村背景下社区发展和社会事业的想法和实施<br/ >
 ##Issues<br/ >
