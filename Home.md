@@ -128,136 +128,136 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ## Education<br />
 ## 教育<br />
 
-❏ Technology Literacy for Majority World, posted July 2015
+❏ Technology Literacy for Majority World, posted July 2015<br />
 ❏ 世界技术文化，2015年7月发布
 
-❏ simplified contextualize http://nand2tetris.org/ to remote context 1 comment, posted July 2015
+❏ simplified contextualize http://nand2tetris.org/ to remote context 1 comment, posted July 2015<br />
 ❏ 简化的背景（http://nand2tetris.org/） ，2015年7月发布
 
-❏ simplfiied contextualized Linux from sracth to Chi. remote context, posted July 2015
+❏ simplfiied contextualized Linux from sracth to Chi. remote context, posted July 2015<br />
 ❏ 中国偏远地区背景下，2015年7月发布
 
-❏ national leadership development, posted July 2015
+❏ national leadership development, posted July 2015<br />
 ❏ 全国性领袖发展，2015年7月发布
 
-❏ remote BT（Bible Translation）/SE education/awareness program 1 comment, posted July 2015
+❏ remote BT（Bible Translation）/SE education/awareness program 1 comment, posted July 2015<br />
 ❏ 偏远地区的圣经翻译，2015年7月发布
 
-❏ remote technological literacy program, posted July 2015
+❏ remote technological literacy program, posted July 2015<br />
 ❏ 偏远地区的扫盲计划，2015年7月发布
 
-❏ MK/TCK internship program, posted July 2015
+❏ MK/TCK internship program, posted July 2015<br />
 ❏ 宣教士的子女，2015年7月发布
 
-❏ Curriculum Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)
+❏ Curriculum Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)<br />
 ❏ 中国的家庭教育课程的补充和圣经的核心价值（特别是移动的家庭）
 
-❏ Education Consultation Support from educators and teachers of Global Chinese churches
+❏ Education Consultation Support from educators and teachers of Global Chinese churches<br />
 ❏ 全球华人教会教育与教师咨询支持
 
 ## Governance and Administration
 ## 治理和管理
 
-❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
+❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015<br />
 ❏ 解决冲突（例如：为全球或跨文化团队），2015年7月发布
 
-❏ project management training, posted July 2015
+❏ project management training, posted July 2015<br />
 ❏ 项目管理培训，2015年7月发布
 
 ## Social Enterprise and Community Development
 ## 社区企业和社区管理
 
 
-❏ social enterprise for BT, posted July 2015
+❏ social enterprise for BT, posted July 2015<br />
 ❏ 圣经翻译的社会企业，2015年7月发布
 
-❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course
+❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course<br />
 ❏ 圣经翻译的社会企业，2015年7月发布，2015年10月Jeremiah和他的妻子一起授课
 
 
 ## Scriptural Translation and Engagement
 ##圣经的翻译和参与
 
-❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015
+❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015<br />
 ❏ MTT-正在进行的程序，2015年7月发布
 
-❏ Christian Fiction for Future Scriptural engagement, posted July 2015
+❏ Christian Fiction for Future Scriptural engagement, posted July 2015<br />
 ❏，2015年7月发布
 
-❏ Scripture/Spiritual fitocracy, posted July 2015
+❏ Scripture/Spiritual fitocracy, posted July 2015<br />
 ❏ 圣经，2015年7月发布
 
-❏ paraconsultant initiatives, posted July 2015
+❏ paraconsultant initiatives, posted July 2015<br />
 ❏，2015年7月发布
 
-❏ Chinese Biblical Scholar Engagement, posted July 2015
+❏ Chinese Biblical Scholar Engagement, posted July 2015<br />
 ❏ 中国圣经学者的参与，2015年7月发布
 
-❏ Blog for Engaging Chinese, posted July 2015
+❏ Blog for Engaging Chinese, posted July 2015<br />
 ❏ 服务中国人的博客，2015年7月发布
 
-❏ Diaspora Chinese Store for Scriptural Engagement/Distribution(I heard that some Chinese stores in Vanuatu help selling vernacular Bible), posted July 2015
-❏ 海外华人/经销店（我听说在瓦努阿图，一些中国商店帮卖白话圣经） ，2015年7月发布
+❏ Diaspora Chinese Store for Scriptural Engagement/Distribution(I heard that some Chinese stores in Vanuatu help selling vernacular Bible), posted July 2015<br />
+❏ 海外华人/经销店（我听说在瓦努阿图，一些中国商店帮卖本地方言版的圣经） ，2015年7月发布
 
-❏ Bridging up gap for Chinese using MTT to global community(Unfortunately, Global and international community using English or other European language as the language, how can we have global Chinese community? Do people have to learned colonial language in order to participate in Bible Translation? Can some of our bilingual Chinese Christians friends bridging the language and cultural barrier between the East and West? Posted July 2015
+❏ Bridging up gap for Chinese using MTT to global community(Unfortunately, Global and international community using English or other European language as the language, how can we have global Chinese community? Do people have to learned colonial language in order to participate in Bible Translation? Can some of our bilingual Chinese Christians friends bridging the language and cultural barrier between the East and West? Posted July 2015<br />
 ❏，2015年7月发布
 
-❏ Advocacy of BT/SE in Chinese diaspora ministry -- Bible Translation ministry has a rather long history in the west, SE(Scriptural Engagement) is still quite new even for English speaking world. What good if Chinese Christian translated the Bible without the right attitude, study and following the scripture. How can Scriptural Engagement be translated. Posted July, 2015, 20-22 Oct 2015(HK Mission Camp for 50+ years), Oct-Nov 2015, Jer sharing with different groups in Hong Kong, etc.
+❏ Advocacy of BT/SE in Chinese diaspora ministry -- Bible Translation ministry has a rather long history in the west, SE(Scriptural Engagement) is still quite new even for English speaking world. What good if Chinese Christian translated the Bible without the right attitude, study and following the scripture. How can Scriptural Engagement be translated. Posted July, 2015, 20-22 Oct 2015(HK Mission Camp for 50+ years), Oct-Nov 2015, Jer sharing with different groups in Hong Kong, etc.<br />
 ❏，2015年7月发布
 
 
-❏ discussion list for BT in Chinese, posted July 2015
+❏ discussion list for BT in Chinese, posted July 2015<br />
 ❏ 中文圣经翻译的讨论列表，2015年7月发布
 
-❏ Scriptural engagement with Chi. Diaspora near the BT projects, posted July 2015
+❏ Scriptural engagement with Chi. Diaspora near the BT projects, posted July 2015<br />
 ❏，2015年7月发布
 
-❏ engaging prayer partner, posted July 2015
+❏ engaging prayer partner, posted July 2015<br />
 ❏ 吸引祷告伙伴，2015年7月发布
 
-❏ orientation for new teams, posted July 2015
+❏ orientation for new teams, posted July 2015<br />
 ❏ 新团队的定位，2015年7月发布
 
-❏ MTT or local colleague internship program, posted July 2015
+❏ MTT or local colleague internship program, posted July 2015<br />
 ❏，2015年7月发布
 
 ## Exegetical Consultants
 ## 解经顾问
 
-❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015, 
+❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015,<br /> 
 ❏ 中国用户协同注释书目，2015年7月发布
 
-Good resource can be found in:https://www.fhl.net/main/
+Good resource can be found in:https://www.fhl.net/main/<br />
 可以在https://www.fhl.net/main/找到优质资源
 
-A lot of good b/s sharing Exegetical resources in Facebook
+A lot of good b/s sharing Exegetical resources in Facebook<br />
 许多好的圣经翻译资源在Facebook共享
 
-❏ Scholar Biblical Background research project, posted July 2015
+❏ Scholar Biblical Background research project, posted July 2015<br />
 ❏ 圣经背景研究项目，2015年7月发布
 
 
 ## Global Translation/networking
 ## 全球（网络）翻译
 
-❏ Collaborative Biblical Language lexicon(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster), a proposal will be presented by Jeremiah Chung
+❏ Collaborative Biblical Language lexicon(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster), a proposal will be presented by Jeremiah Chung<br />
 ❏ 协同圣经语言词典（中国，与区域变化：大陆、台湾、香港的…不同的集群），建议将被Jeremiah Chung提出
 
 Topic: "Collaborative Open Source Multi-regional Chinese Lexicon" 
- International Symposium of ARTIS@HKBU 2016: Researching Collaborative Translation (7-8 April 2016).
+ International Symposium of ARTIS@HKBU 2016: Researching Collaborative Translation (7-8 April 2016).<br />
 主题：“合作开源多区域汉语词典”
 
 
-❏ Academic literature Translation project, posted July 2015
+❏ Academic literature Translation project, posted July 2015<br />
 ❏ 学术文献翻译项目，2015年7月发布
 
-❏ Blog in Chinese Bibletranslator.org (Jeremiah already http://gosp4el.blogspot.com/), posted July 2015
+❏ Blog in Chinese Bibletranslator.org (Jeremiah already http://gosp4el.blogspot.com/), posted July 2015<br />
 ❏ 写一个中文圣经翻译的博客（Jeremiah 已经写了一个，它的网址是http://gosp4el.blogspot.com/），2015年7月发布
 
-❏ adapting and mapping projects, posted July 2015
+❏ adapting and mapping projects, posted July 2015<br />
 ❏ ，2015年7月发布
 
-❏ Connect with Hadavar, posted July 2015
+❏ Connect with Hadavar, posted July 2015<br />
 ❏ 与Hadavar联系，2015年7月发布
 
 ❏ Engaging education insitutes and Seminary, Nov 2015<br />
