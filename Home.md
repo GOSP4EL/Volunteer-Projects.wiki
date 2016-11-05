@@ -138,10 +138,10 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏，2015年7月发布
 
 ❏ national leadership development, posted July 2015
-❏，2015年7月发布
+❏全国性领袖发展，2015年7月发布
 
 ❏ rural BT/SE education/awareness program 1 comment, posted July 2015
-❏，2015年7月发布
+❏圣经翻译，2015年7月发布
 
 ❏ rural technological literacy program, posted July 2015
 ❏，2015年7月发布
