@@ -8,6 +8,9 @@ How to GitHub? GitHub is not too Chinese friendly?
 
 Ray老师建议: https://www.sourcetreeapp.com/
 
+Ray 介绍  https://scrapy.org/  “An open source and collaborative framework for extracting the data you need from websites.
+In a fast, simple, yet extensible way.”
+
 
 How to localize into Chinese?
 
