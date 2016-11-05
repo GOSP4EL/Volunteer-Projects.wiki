@@ -112,18 +112,21 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏ 为圣经翻译项目的中国技术供应商和贸易，2015年7月发布<br />
 
 ❏ Cloning and contextualized Door43 in global Chinese context, posted July 2015<br />
-❏https://Door43.org2015年7月发布<br />
+❏ 在全球中文语境下学习并将Door43(https://Door43.org)本土化，2015年7月发布<br />
 
 ❏ Contextualized WA in global Chiense context, posted July 2015<br />
+❏ 在全球中文语境下将WA（Wycliffe Associate）本土化，2015年7月发布<br />
 
-❏ Modularized BT process for outsourcing to volutneers, posted July 2015<br />
+❏ Modularized BT process for outsourcing to volunteers, posted July 2015<br />
+❏圣经翻译过程的模块向志愿者外包，2015年7月发布<br />
 
 ❏ MAST, posted July 2015, <br />
-
+❏2015年7月发布<br />()
 
 
 
 ## Education<br />
+## 教育<br />
 
 ❏ Technology Literacy for Majority World, posted July 2015
 
@@ -227,24 +230,36 @@ potential assignment for Seminary students in various Seminary, contacted Taiwan
 ❏ Global Diaspora Forum engagement(Manila, 2013) -- How can Chinese diaspora GOSP4EL contribute in the Global diaspora dialogue in the future. posted in July 2015, Connect with Lausane Group about Chinese translation for their prayer news
 
 ❏ compile Jeremiah and others' writing and resources about CDL(Chinese diaspora laity), posted in July 2015, September 2015, publication LeanPub, need to spend quite significant time for formatting. Volunteer familiar with LeanPub and/or Markdown language are welcome to come.
+❏ 编译耶利米和他人的写作资源的CDL（华人信徒），出版leanpub，需要花费相当可观的时间格式。志愿者熟悉leanpub和/或减价的语言来。2015年7月和8月发布，
 
 ❏ Summarize and translate Jeremiah's writing into Chinese book, posted in July 2015
+❏ 总结和翻译耶利米的写作加入中文圣经里，2015年7月发布
 
 ❏ MVP -- minimal viable product, posted July 2015
+❏ MVP -- 小型的可行性产品，2015年7月发布
 
 ## Training
+## 培训
 
 ❏ regularly short-term engagement from Chi. Churches, posted July 2015
+❏ 经常参加中国教会的短期培训，2015年7月发布
 
 ❏ training material development, posted July 2015
+❏ 培训资料的开发，2015年7月发布
+
 ---
 
-##Micellenious
+## Miscellaneous
+## 其它
 
 ❏ move teamworks item to here, posted July 2015
+❏ 将团队建设的项目搬到网络，2015年7月发布
 
 ❏ Translating newsletter, posted July 2015
+❏ 翻译信件，2015年7月
 
 ❏ editing newsletter, posted July 2015
+❏ 编辑信件，2015年7月
 
 ❏ Online store, distributing of open resources, posted July 2015
+❏ 网店，开放资源的发布，2015年7月发布
