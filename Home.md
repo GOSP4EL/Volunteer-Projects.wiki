@@ -90,27 +90,29 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ## 语言技术<br />
 
 ❏ Localized Bibledit interface(e.g. Chinese, other languages), posted Oct 2015<br />
-❏ 圣经语言的本地化接入(例如中文，或其他语言),2015年10月<br />
+❏ 圣经语言的本地化接入(例如中文，或其他语言),2015年10月发布<br />
 
 ❏ Translating instruction for keyboarding non-Roman script, etc., posted July 2015<br />
-❏键盘非罗马字母等的翻译指令，2015年7月<br />
+❏键盘非罗马字母等的翻译指令，2015年7月发布<br />
 
 ❏ Support for language technology(provide training for Translation software), posted July 2015<br />
-❏语言技术方面可提供的帮助（提供翻译软件培训），2015年7月<br />
+❏语言技术方面可提供的帮助（提供翻译软件培训），2015年7月发布<br />
 
 ❏ liaison for computer support, posted July 2015<br />
-❏联络计算机支持，2015年7月<br />
+❏联络计算机支持，2015年7月发布<br />
 
 
 ## Information and Communication Technology<br />
 ##信息与通信技术<br />
 
 ❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015<br />
-❏ 硬件开发和设计硬件开发和设计（？树莓派）
+❏ 硬件开发和设计硬件开发和设计（？树莓派）2015年7月发布<br />
 
 ❏ China based Technical suppliers and trading for BT project, posted July 2015<br />
+❏ 为圣经翻译项目的中国技术供应商和贸易，2015年7月发布<br />
 
 ❏ Cloning and contextualized Door43 in global Chinese context, posted July 2015<br />
+❏
 
 ❏ Contextualized WA in global Chiense context, posted July 2015<br />
 
