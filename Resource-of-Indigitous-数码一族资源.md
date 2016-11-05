@@ -17,4 +17,6 @@ How to distribute App, if googleplay is not working?
 From the Lead of an indigitous project:
 "Once we generate the .APK, the app can be put in many places to download from the web. I know of more than one SAB app that is handled this way. For some places without connectivity, or low band width, the best distribution is by saving the app and audio files to an SD card that can be inserted into a phone."(5 Nov 2016)
 
+共享书目的处理软件 Zotero, 也是开源软件。
+
 
