@@ -2,14 +2,17 @@
 
 The following books/literature by Kee Chi Hing
 
-《營商能耐可以改變社會》作者: 紀治興 / 鄭敏華, 出版社: 香港：思網絡, 副标题: 一部寫在金融海嘯當下還敢為社會更美好想像的社企營運手冊, 出版年: 2008, ISBN: 9789881771919
+《营商能耐可以改变社会》 作者：纪治兴/郑敏华，出版社：香港：思网络，副标题：一部写在金融海啸当下还敢为社会更美好想像的社企营运手册，出版年： 2008, ISBN: 9789881771919
 
-《社企營商二十式》, 中英雙語，免費下載。http://www.social-enterprises.gov.hk/tc/info-pub/publications.html
+《社企营商二十式》，中英双语，免费下载。http://www.social-enterprises.gov.hk/tc/info-pub/publications.html
 
-《豐盛辦髮》作者	紀治興, 鄭敏華，出版社，思網絡，ISBN	9789881771971， 價格HK$128.00
+《丰盛办发》 作者 纪治兴，郑敏华<br/ >
+出版社：思网络 ISBN 9789881771971<br/ >
+价格HK $ 128.00
 
-《社會企業－－信仰實踐與反思》, 作者	紀治興, 關志康, 陳國芳, 出版社	基督教文藝出版社,ISBN	9789622942134, 
-價格	HK$80.00
+《社会企业 - 信仰实践与反思》 作者纪治兴，关志康，陈国芳 <br/ >
+出版社:基督教文艺出版社 ISBN 9789622942134 <br/ >
+价格HK $ 80.00<br/ >
 
 《使命商道》、
 
@@ -49,4 +52,3 @@ www.transformatinalsme.org
 www.theologyofwork.com
 
 https://b4blessing.com
-
