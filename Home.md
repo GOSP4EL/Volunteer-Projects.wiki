@@ -84,7 +84,7 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 
 
 # Potential Service/Product<br />
-#潜在的服务／产品<br />
+# 潜在的服务／产品<br />
 
 ## Language Technology<br />
 ## 语言技术<br />
@@ -93,17 +93,17 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏ 圣经语言的本地化接入(例如中文，或其他语言),2015年10月发布<br />
 
 ❏ Translating instruction for keyboarding non-Roman script, etc., posted July 2015<br />
-❏键盘非罗马字母等的翻译指令，2015年7月发布<br />
+❏ 键盘非罗马字母等的翻译指令，2015年7月发布<br />
 
 ❏ Support for language technology(provide training for Translation software), posted July 2015<br />
-❏语言技术方面可提供的帮助（提供翻译软件培训），2015年7月发布<br />
+❏ 语言技术方面可提供的帮助（提供翻译软件培训），2015年7月发布<br />
 
 ❏ liaison for computer support, posted July 2015<br />
-❏联络计算机支持，2015年7月发布<br />
+❏ 联络计算机支持，2015年7月发布<br />
 
 
 ## Information and Communication Technology<br />
-##信息与通信技术<br />
+## 信息与通信技术<br />
 
 ❏ hardware development and design(Linux Wasta with what hardware? Rasberry Pi, chrome book) posted in July, 2015, Jeremiah tried Reaberry Pi with Rasberian Linux Sep, 2015<br />
 ❏ 硬件开发和设计硬件开发和设计（？树莓派）2015年7月发布<br />
@@ -118,7 +118,7 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏ 在全球中文语境下将WA（Wycliffe Associate）本土化，2015年7月发布<br />
 
 ❏ Modularized BT process for outsourcing to volunteers, posted July 2015<br />
-❏圣经翻译过程的模块向志愿者外包，2015年7月发布<br />
+❏ 圣经翻译过程的模块向志愿者外包，2015年7月发布<br />
 
 ❏ MAST, posted July 2015, <br />
 ❏()2015年7月发布<br />
@@ -129,20 +129,28 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ## 教育<br />
 
 ❏ Technology Literacy for Majority World, posted July 2015
+❏ 世界技术文化，2015年7月发布
 
 ❏ simplified contextualize http://nand2tetris.org/ to rural context 1 comment, posted July 2015
+❏ 简化的背景（http://nand2tetris.org/） ，2015年7月发布
 
 ❏ simplfiied contextualized Linux from sracth to Chi. rural context, posted July 2015
+❏，2015年7月发布
 
 ❏ national leadership development, posted July 2015
+❏，2015年7月发布
 
 ❏ rural BT/SE education/awareness program 1 comment, posted July 2015
+❏，2015年7月发布
 
 ❏ rural technological literacy program, posted July 2015
+❏，2015年7月发布
 
 ❏ MK/TCK internship program, posted July 2015
+❏，2015年7月发布
 
 ❏ Curriculum Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)
+❏
 
 ❏ Education Consultation Support from educators and teachers of Global Chinese churches
 
@@ -150,53 +158,73 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ## 治理和管理
 
 ❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015
+❏，2015年7月发布
 
 ❏ project management training, posted July 2015
+❏，2015年7月发布
 
 ## Social Enterprise and Community Development
 ## 社区企业和社区管理
 
 
 ❏ social enterprise for BT, posted July 2015
+❏，2015年7月发布
 
 ❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course
+❏，2015年7月发布
 
 
 ## Scriptural Translation and Engagement
 ##圣经的翻译和参与
 
 ❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015
+❏，2015年7月发布
 
 ❏ Christian Fiction for Future Scriptural engagement, posted July 2015
+❏，2015年7月发布
 
 ❏ Scripture/Spiritual fitocracy, posted July 2015
+❏，2015年7月发布
 
 ❏ paraconsultant initiatives, posted July 2015
+❏，2015年7月发布
 
 ❏ Chinese Biblical Scholar Engagement, posted July 2015
+❏，2015年7月发布
 
 ❏ Blog for Engaging Chinese, posted July 2015
+❏，2015年7月发布
 
 ❏ Diaspora Chinese Store for Scriptural Engagement/Distribution(I heard that some Chinese stores in Vanuatu help selling vernacular Bible), posted July 2015
+❏，2015年7月发布
 
 ❏ Bridging up gap for Chinese using MTT to global community(Unfortunately, Global and international community using English or other European language as the language, how can we have global Chinese community? Do people have to learned colonial language in order to participate in Bible Translation? Can some of our bilingual Chinese Christians friends bridging the language and cultural barrier between the East and West? Posted July 2015
+❏，2015年7月发布
 
 ❏ Advocacy of BT/SE in Chinese diaspora ministry -- Bible Translation ministry has a rather long history in the west, SE(Scriptural Engagement) is still quite new even for English speaking world. What good if Chinese Christian translated the Bible without the right attitude, study and following the scripture. How can Scriptural Engagement be translated. Posted July, 2015, 20-22 Oct 2015(HK Mission Camp for 50+ years), Oct-Nov 2015, Jer sharing with different groups in Hong Kong, etc.
+❏，2015年7月发布
+
 
 ❏ discussion list for BT in Chinese, posted July 2015
+❏，2015年7月发布
 
 ❏ Scriptural engagement with Chi. Diaspora near the BT projects, posted July 2015
+❏，2015年7月发布
 
 ❏ engaging prayer partner, posted July 2015
+❏，2015年7月发布
 
 ❏ orientation for new teams, posted July 2015
+❏，2015年7月发布
 
 ❏ MTT or local colleague internship program, posted July 2015
+❏，2015年7月发布
 
 ## Exegetical Consultants
 ## 解经顾问
 
 ❏ Collaborative Annotated Bibliography for Chinese users, posted in July 2015, 
+❏，2015年7月发布
 
 Good resource can be found in:
 https://www.fhl.net/main/
@@ -205,6 +233,7 @@ A lot of good b/s sharing Exegetical resources in Facebook
 
 
 ❏ Scholar Biblical Background research project, posted July 2015
+❏，2015年7月发布
 
 
 ## Global Translation/networking
@@ -216,12 +245,16 @@ Topic: "Collaborative Open Source Multi-regional Chinese Lexicon"
  International Symposium of ARTIS@HKBU 2016: Researching Collaborative Translation (7-8 April 2016).
 
 ❏ Academic literature Translation project, posted July 2015
+❏，2015年7月发布
 
 ❏ Blog in Chinese Bibletranslator.org (Jeremiah already http://gosp4el.blogspot.com/), posted July 2015
+❏，2015年7月发布
 
 ❏ adapting and mapping projects, posted July 2015
+❏，2015年7月发布
 
 ❏ Connect with Hadavar, posted July 2015
+❏，2015年7月发布
 
 ❏ Engaging education insitutes and Seminary, Nov 2015
 
