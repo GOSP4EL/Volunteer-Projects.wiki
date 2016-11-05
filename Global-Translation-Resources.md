@@ -3,7 +3,7 @@ OmegaT 是一种使用Java语言编写的免费译法记忆程序。它是提供
 http://www.omegat.org/zh_CN/omegat.html
 
 There were free MOOC courses on computer aid translation with Peking Uni.<br/ >
-计算机辅助翻译原理与实践 
+计算机辅助翻译原理与实践,本课程适用于翻译硕士专业研究生、外语专业高年级本科生、翻译工作者以及外语爱好者等。<br/ >
 https://www.coursera.org/course/catmooc
 
 Chinese based Collaborative Translation site:
