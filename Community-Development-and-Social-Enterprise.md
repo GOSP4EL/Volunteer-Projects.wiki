@@ -2,10 +2,12 @@
 
 The following books/literature by Kee Chi Hing
 
+
+《社企营商二十式》，中英双语，免费下载。<br/ >
+http://www.social-enterprises.gov.hk/tc/info-pub/publications.html<br/ >
+
 《营商能耐可以改变社会》 作者：纪治兴/郑敏华<br/ >
 出版社：香港：思网络 ISBN：9789881771919<br/ >
-
-《社企营商二十式》，中英双语，免费下载。http://www.social-enterprises.gov.hk/tc/info-pub/publications.html
 
 《丰盛办发》 作者 纪治兴/郑敏华<br/ >
 出版社：思网络 ISBN：9789881771971<br/ >
@@ -24,7 +26,7 @@ The following books/literature by Kee Chi Hing
 价格HK $ 68.00<br/ >
 
 《杀死你的不是改变：人生下半场要思考的六个问题》　作者：纪治兴/黄大业<br/ >
-出版社：印象文字<br/ >
+出版社：印象文字　ISBN：9789624574913<br/ >
 价格HK $ 88.00<br/ >
 
 #Ideas and Implementation of CD and SE in Rural Context
