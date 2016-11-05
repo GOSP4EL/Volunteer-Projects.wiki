@@ -3,7 +3,7 @@
 The following books/literature by Kee Chi Hing
 
 
-《社企营商二十式》，中英双语，免费下载。<br/ >
+《社企营商二十式》　中英双语，免费下载。<br/ >
 http://www.social-enterprises.gov.hk/tc/info-pub/publications.html<br/ >
 
 《营商能耐可以改变社会》 作者：纪治兴/郑敏华<br/ >
