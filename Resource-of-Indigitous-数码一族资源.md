@@ -37,3 +37,9 @@ Data and World's language and people website:
 http://wals.info/
 
 http://zh.etnopedia.org/wiki/index.php/%E9%A6%96%E9%A1%B5
+
+可以用下面的工具來学习、温习圣经，作主日学教才嗎？
+
+http://www.memrise.com/app/
+
+http://ankisrs.net/
