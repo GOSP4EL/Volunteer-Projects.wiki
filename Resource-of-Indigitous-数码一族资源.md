@@ -6,6 +6,8 @@ How to GitHub?
 
 How to localize into Chinese?
 
-Omega-T is a tool for Computer Aid Translation?
+Omega-T is a tool for Computer Aid Translation.
+
+How to distribute App, if googleplay is not working?
 
 
