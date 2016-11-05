@@ -1,4 +1,4 @@
-OmegaT, a machine aid translation software with the help of computer's memory.
+OmegaT, a machine aid translation software with the help of computer's memory.<br/ >
 OmegaT 是一种使用Java语言编写的免费译法记忆程序。它是提供给专业翻译人员使用的工具。但它不会自动为你进行翻译。（进行这项工作的软件叫做“机器翻译”，你得去别处找。）
 http://www.omegat.org/zh_CN/omegat.html
 
