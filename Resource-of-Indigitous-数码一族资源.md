@@ -1,6 +1,8 @@
 数码一族资源
 
-How to VPN? 
+How to get free VPN? 
+
+https://getlantern.org/
 
 How to GitHub? GitHub is not too Chinese friendly?
 
