@@ -2,7 +2,10 @@
 
 How to VPN? 
 
-How to GitHub?
+How to GitHub? GitHub is not too Chinese friendly?
+
+Ray老师建议: https://www.sourcetreeapp.com/
+
 
 How to localize into Chinese?
 
