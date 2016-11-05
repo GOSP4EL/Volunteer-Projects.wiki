@@ -112,7 +112,7 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏ 为圣经翻译项目的中国技术供应商和贸易，2015年7月发布<br />
 
 ❏ Cloning and contextualized Door43 in global Chinese context, posted July 2015<br />
-❏
+❏https://Door43.org2015年7月发布<br />
 
 ❏ Contextualized WA in global Chiense context, posted July 2015<br />
 
