@@ -43,3 +43,10 @@ http://zh.etnopedia.org/wiki/index.php/%E9%A6%96%E9%A1%B5
 http://www.memrise.com/app/
 
 http://ankisrs.net/
+
+Workflow + Rapid Application Development + Open Source(From Bro. Chai) 
+https://www.joget.org/
+
+For those who need pictures for their Website, a great resource for free images is Unsplash (Free Do whatever you want hi-respictures) https://unsplash.com/ (From Bro. P. Kontaski)
+
+
