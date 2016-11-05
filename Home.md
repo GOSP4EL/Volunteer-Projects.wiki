@@ -121,7 +121,7 @@ Step 17. Prototype the selected solutions to test for their viability <br />
 ❏圣经翻译过程的模块向志愿者外包，2015年7月发布<br />
 
 ❏ MAST, posted July 2015, <br />
-❏2015年7月发布<br />()
+❏()2015年7月发布<br />
 
 
 
@@ -204,6 +204,7 @@ A lot of good b/s sharing Exegetical resources in Facebook
 
 
 ## Global Translation/networking
+## 全球（网络）翻译
 
 ❏ Collaborative Biblical Language lexicon(Chinese, with regional variation:Mainland, Taiwan, Hong Kong, ....different cluster), a proposal will be presented by Jeremiah Chung
 
@@ -222,15 +223,19 @@ Topic: "Collaborative Open Source Multi-regional Chinese Lexicon"
 
 potential assignment for Seminary students in various Seminary, contacted Taiwan, Hong Kong and Malaysia.
 
-❏ Engage PBT and WO(Taiwan), posted July 2015
+
+❏ Engage PBT(pioneer bible translation) and WO(Wycliffe Office in Taiwan), posted July 2015
+❏ 从事圣经翻译开发和威克里夫圣经翻译会台湾分会, 2015年7月发布
 
 
 ## Research and Development
+## 研究与开发
 
 ❏ Global Diaspora Forum engagement(Manila, 2013) -- How can Chinese diaspora GOSP4EL contribute in the Global diaspora dialogue in the future. posted in July 2015, Connect with Lausane Group about Chinese translation for their prayer news
+❏ 全球散居论坛参与（马尼拉，2013） - 中国侨民GOSP4EL如何在未来的全球散居群体对话中作出贡献。 发表在2015年7月，连接与Lausane集团关于他们的祷告新闻的中文翻译。
 
 ❏ compile Jeremiah and others' writing and resources about CDL(Chinese diaspora laity), posted in July 2015, September 2015, publication LeanPub, need to spend quite significant time for formatting. Volunteer familiar with LeanPub and/or Markdown language are welcome to come.
-❏ 编译耶利米和他人的写作资源的CDL（华人信徒），出版leanpub，需要花费相当可观的时间格式。志愿者熟悉leanpub和/或减价的语言来。2015年7月和8月发布，
+❏ 编译耶利米和他人的写作资源的CDL（华人信徒），2015年7月和8月发布，leanpub（leanpub电子书出版发布平台），需要花费相当可观的时间格式。志愿者熟悉leanpub和/或减价的语言来。
 
 ❏ Summarize and translate Jeremiah's writing into Chinese book, posted in July 2015
 ❏ 总结和翻译耶利米的写作加入中文圣经里，2015年7月发布
