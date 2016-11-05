@@ -34,7 +34,7 @@ http://www.social-enterprises.gov.hk/tc/info-pub/publications.html<br/ >
 ##Issues<br/ >
 ##问题<br/ >
 The price of agricultural products drop significant after hard labor because the supply increasing dramatically with many people planting the same thing without awareness of the change of market, planning and coordination.<br/ >
-因为许多人在没有意识到市场，规划和协调变化的情况下，不转型种植方向，导致部分农作物供不应求。这就导致了即使农民劳作十分辛苦，农产品的价格依旧显著下跌。<br/ >
+许多劳动者在没有意识到市场，规划和协调变化的情况下，不转型种植方向，导致部分农作物供不应求。这就导致了即使农民劳作十分辛苦，农产品的价格依旧显著下跌的结果。<br/ >
 
 
 
