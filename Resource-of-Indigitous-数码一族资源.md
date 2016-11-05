@@ -25,7 +25,7 @@ http://blog.csdn.net/rise51/article/details/51588040
 
 国内的MOOC 有什么好资源？好的课程？学习方法？有什么好介绍？
 
-coursera.org
+https://www.coursera.org
 
 https://www.edx.org/
 
