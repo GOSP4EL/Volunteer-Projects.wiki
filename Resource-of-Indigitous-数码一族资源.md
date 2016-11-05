@@ -20,4 +20,13 @@ From the Lead of an indigitous project:
 
 共享书目的处理软件 Zotero, 也是开源软件。
 
+Vincent 老师：NLP 在搜索方面的应用的开源工具：Lucene
+http://blog.csdn.net/rise51/article/details/51588040
+
+国内的MOOC 有什么好资源？好的课程？学习方法？有什么好介绍？
+
+coursera.org
+
+https://www.edx.org/
+
 
