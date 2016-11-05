@@ -32,4 +32,8 @@ https://www.coursera.org
 
 https://www.edx.org/
 
+Data and World's language and people website:
 
+http://wals.info/
+
+http://zh.etnopedia.org/wiki/index.php/%E9%A6%96%E9%A1%B5
