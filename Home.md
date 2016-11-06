@@ -74,7 +74,7 @@ Paul Brest, Nadia Roumani, and Jason Bade.<br />
 ##圣经的翻译和参与
 
 ❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015<br />
-❏ MTT-正在进行的程序，2015年7月发布
+❏ MTT(母语翻译员) - 一个正在进行的程序 - 顾问和团队领导可能长期休假或离开，我们如何能够贡献，以便母语翻译员（MTT）能够有效地在他们的项目中继续服务。2015年7月发布
 
 ❏ Christian Fiction for Future Scriptural engagement, posted July 2015<br />
 ❏，2015年7月发布
@@ -83,7 +83,7 @@ Paul Brest, Nadia Roumani, and Jason Bade.<br />
 ❏ 圣经，2015年7月发布
 
 ❏ paraconsultant initiatives, posted July 2015<br />
-❏，2015年7月发布
+❏ 副顾问，2015年7月发布
 
 ❏ Chinese Biblical Scholar Engagement, posted July 2015<br />
 ❏ 中国圣经学者的参与，2015年7月发布
@@ -105,7 +105,7 @@ Paul Brest, Nadia Roumani, and Jason Bade.<br />
 ❏ 中文圣经翻译的讨论列表，2015年7月发布
 
 ❏ Scriptural engagement with Chi. Diaspora near the BT projects, posted July 2015<br />
-❏，2015年7月发布
+❏ ，2015年7月发布
 
 ❏ engaging prayer partner, posted July 2015<br />
 ❏ 吸引祷告伙伴，2015年7月发布
@@ -114,7 +114,7 @@ Paul Brest, Nadia Roumani, and Jason Bade.<br />
 ❏ 新团队的定位，2015年7月发布
 
 ❏ MTT or local colleague internship program, posted July 2015<br />
-❏，2015年7月发布
+❏ 母语圣经翻译员或本地同事实习计划，2015年7月发布
 
 ## Exegetical Consultants
 ## 解经顾问
@@ -140,7 +140,7 @@ A lot of good b/s sharing Exegetical resources in Facebook<br />
 
 Topic: "Collaborative Open Source Multi-regional Chinese Lexicon" 
  International Symposium of ARTIS@HKBU 2016: Researching Collaborative Translation (7-8 April 2016).<br />
-主题：“合作开源多区域汉语词典”
+主题：“合作开源多区域汉语词典”,国际研讨会
 
 
 ❏ Academic literature Translation project, posted July 2015<br />
