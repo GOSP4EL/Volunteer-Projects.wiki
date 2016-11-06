@@ -1,4 +1,4 @@
-DMin Thesis Engaging Chinese Laity
+DMin Thesis Engaging Chinese Laity for Bible Translation Ministry
 
 Some work upload to https://gcts.academia.edu/JeremiahChung
 
