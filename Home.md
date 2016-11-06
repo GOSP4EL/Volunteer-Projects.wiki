@@ -10,7 +10,7 @@ Since I am interested in engaging in Chinese Diaspora Evangelical Laities, I wou
 How can we deal with ideas and potential Service/Product? We may consider the 17 steps of
 "Problem Solving, Human-Centered Design, and Strategic Processes" by 
 Paul Brest, Nadia Roumani, and Jason Bade.<br />
-我们如何处理想法和潜在的服务/产品？ 我们可以考虑由Paul Brest，Nadia Roumani和Jason Bade提出的以“解决问题，以人为中心的设计和战略过程”为中心的17个步骤。<br />
+我们如何处理想法和潜在的服务/产品？ 我们可以考虑由Paul Brest，Nadia Roumani和Jason Bade提出的以“解决问题，以人为中心的设计和战略过程”为中心的[17步骤](https://github.com/GOSP4EL/Volunteer-Projects/wiki/17-steps-for-project-%E8%A7%A3%E5%86%B3%E9%97%AE%E9%A2%98%EF%BC%8C%E4%BB%A5%E4%BA%BA%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%92%8C%E6%88%98%E7%95%A5%E8%BF%87%E7%A8%8B%E2%80%9D%E4%B8%BA%E4%B8%AD%E5%BF%83%E7%9A%8417%E4%B8%AA%E6%AD%A5%E9%AA%A4)“。<br />
 
 
 # Potential Service/Product<br />
