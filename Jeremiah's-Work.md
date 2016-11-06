@@ -17,6 +17,8 @@ http://scriptsource.org/cms/scripts/page.php?item_id=entry_detail&uid=pemzjhm55y
 
 http://gosp4el.blogspot.com/ (GOSP4EL update October, 2016)
 
+https://prezi.com/axh4p0dhugxf/morrison-network-for-bible-translation/
+
 ----
 Elearning Resource
 
