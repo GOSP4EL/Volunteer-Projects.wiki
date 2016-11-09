@@ -8,7 +8,7 @@
 
 # [Strategy for GOSP4EL](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Strategy-for-GOSP4EL)
 
-# [Social Enterprise and Community Development](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Community-Development-and-Social-Enterprise)
+# [Social Enterprise and Community Development 社会企业与社区发展](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Community-Development-and-Social-Enterprise-%E7%A4%BE%E5%8C%BA%E5%8F%91%E5%B1%95%E5%92%8C%E7%A4%BE%E4%BC%9A%E4%BA%8B%E4%B8%9A)
 
 # [Learning Biblical Languages](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Resources-for-Learning-Biblical-Languages)
 
