@@ -4,6 +4,10 @@
 
 https://indigitous.org/resources/
 
+###Hackathon Hackers Ettique(How do you think? How should we modify to fit our GOSP4EL context and value?)
+
+https://medium.com/hackathon-hackers/hackathon-hackers-etiquette-cbcb9d1cda54#.79wt15vrq
+
 ##How to get free VPN? 
 
 https://getlantern.org/
