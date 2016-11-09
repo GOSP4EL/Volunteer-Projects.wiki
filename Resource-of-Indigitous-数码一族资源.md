@@ -81,3 +81,32 @@ http://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action#t-1021575
 ##Programming Basic - Learning together
 
 http://www.dummies.com/programming/coding-for-dummies-cheat-sheet/
+
+###Helpful Website for beginner
+
+https://www.codecademy.com/
+
+www.coursera.org
+
+www.udacity.com
+
+www.hackdesign.org
+
+www.code.org
+
+www.w3schools.com
+
+http://developer.mozilla.org
+
+www.stackoverflow.com
+
+###Tech News and Community
+
+www.techcrunch.com
+
+https://news.ycombinator.com/
+
+https://www.meetup.com/
+
+
+
