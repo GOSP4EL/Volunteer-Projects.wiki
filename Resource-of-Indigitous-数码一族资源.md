@@ -1,5 +1,9 @@
 #数码一族资源
 
+##English resources
+
+https://indigitous.org/resources/
+
 ##How to get free VPN? 
 
 https://getlantern.org/
