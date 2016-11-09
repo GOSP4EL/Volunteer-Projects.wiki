@@ -10,6 +10,7 @@ https://github.com/liudongmiao/bibledata (Public Domain, not sure whether those 
 
 https://github.com/matt-cook/bible/tree/master/en
 
+https://sourceforge.net/projects/zefania-sharp/files/Bibles/ENG/
 
 #Translation of Name
 
