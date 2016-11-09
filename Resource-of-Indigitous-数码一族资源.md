@@ -21,6 +21,8 @@ In a fast, simple, yet extensible way.”
 
 Omega-T is a tool for Computer Aid Translation.
 
+Google Translate can translate between( Traditional Chinese <-> Simplified Chinese -> Han Yu Pin Yin)
+谷歌翻译可以繁体简体互译，简体下面有汉语拼音。
 
 ##How to distribute App, if googleplay is not working?
 
