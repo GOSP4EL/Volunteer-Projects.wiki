@@ -1,4 +1,4 @@
-# [Language Technology](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Language-Technology)
+# [Language Technology 语言科技](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Language-Technology-%E8%AF%AD%E8%A8%80%E6%8A%80%E6%9C%AF)
 
 # [Information and Communication Technology](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Information-and-Communication-Technology)
 
