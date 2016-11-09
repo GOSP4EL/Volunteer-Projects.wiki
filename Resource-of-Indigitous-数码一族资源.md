@@ -67,7 +67,7 @@ https://unsplash.com/ (From Bro. P. Kontaski)
 
 http://www.themacro.com/articles/2016/01/minimum-viable-product-process/ (From Slack KBMM Ken Arnold)
 
-To my team members(Indigitous Nov 2016):
+##To my team members(Indigitous Nov 2016):
 
 I am sorry that you were assigned my team. I think one of the key success in your professional and in your life is some key decisions about what profession, what to believe, whom to marry .... I think asking the right question can be very important. One of the key questions in indigitous is that which project should I be in. I think decision of the projects can help you to develop long term impact in your life. What are the most important things that every one should learn?
 I hope that you can keep asking good question and going. After watching the following video, you can reflect more. And you are always welcome to dialogue and asking me questions.
