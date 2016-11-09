@@ -1,6 +1,6 @@
 #数码一族资源
 
-##English resources
+##Indigitous resources in English
 
 https://indigitous.org/resources/
 
