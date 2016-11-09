@@ -36,20 +36,9 @@ http://www.social-enterprises.gov.hk/tc/info-pub/publications.html<br/ >
 The price of agricultural products drop significant after hard labor because the supply increasing dramatically with many people planting the same thing without awareness of the change of market, planning and coordination.<br/ >
 许多劳动者在没有意识到市场，规划和协调变化的情况下，不转型种植方向，导致部分农作物供不应求。这就导致了即使农民劳作十分辛苦，农产品的价格依旧显著下跌的结果。<br/ >
 
-#Online Training Resources
+#Online Training Resources(MOOC)
 
 https://novoed.com
-
-
-
-
-#Online Resources<br/ >
-#在线资源<br/ >
-Look for courses in https://www.memrise.com/<br/ >
-
-Look for falshcard in http://ankisrs.net/<br/ >
-
-中文希伯来语学习资源 http://www.palgemayim.net/<br/ >
 
 Open Source China GIS(Geo－Information system)<br/ >
 开源的中国地理信息项目
