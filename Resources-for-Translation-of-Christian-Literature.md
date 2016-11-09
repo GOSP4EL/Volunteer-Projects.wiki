@@ -12,6 +12,11 @@ https://github.com/matt-cook/bible/tree/master/en
 
 https://sourceforge.net/projects/zefania-sharp/files/Bibles/ENG/
 
+#Bible Translation Theory and Practice
+
+
+
+
 #Translation of Name
 
 This is a project for the Bible Translation Track of DMin(Gordon Conwell Theological Seminary) course in 2010
