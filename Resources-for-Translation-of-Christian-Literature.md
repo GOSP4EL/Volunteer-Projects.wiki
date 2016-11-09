@@ -1,3 +1,11 @@
+#Bible Translation of different versions and languages 
+
+https://thedigitalbiblelibrary.org/
+
+https://www.digitalbibleplatform.com
+
+http://www.crosswire.org/sword/modules/ModDisp.jsp?modType=Bibles 
+
 #Translation of Name
 
 This is a project for the Bible Translation Track of DMin(Gordon Conwell Theological Seminary) course in 2010
