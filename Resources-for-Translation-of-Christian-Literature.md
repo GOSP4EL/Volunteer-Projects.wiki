@@ -8,6 +8,8 @@ http://www.crosswire.org/sword/modules/ModDisp.jsp?modType=Bibles
 
 https://github.com/liudongmiao/bibledata (Public Domain, not sure whether those are open source, aka for personal use)
 
+https://github.com/matt-cook/bible/tree/master/en
+
 
 #Translation of Name
 
