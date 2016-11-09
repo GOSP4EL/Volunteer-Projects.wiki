@@ -77,3 +77,7 @@ I hope that you can keep asking good question and going. After watching the foll
 Thus, I would like to share a ted video with you:
  
 http://www.ted.com/talks/simon_sinek_how_great_leaders_inspire_action#t-1021575
+
+##Programming Basic - Learning together
+
+http://www.dummies.com/programming/coding-for-dummies-cheat-sheet/
