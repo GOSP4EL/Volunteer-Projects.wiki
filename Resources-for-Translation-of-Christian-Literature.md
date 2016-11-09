@@ -6,6 +6,9 @@ https://www.digitalbibleplatform.com
 
 http://www.crosswire.org/sword/modules/ModDisp.jsp?modType=Bibles 
 
+https://github.com/liudongmiao/bibledata (Public Domain, not sure whether those are open source, aka for personal use)
+
+
 #Translation of Name
 
 This is a project for the Bible Translation Track of DMin(Gordon Conwell Theological Seminary) course in 2010
