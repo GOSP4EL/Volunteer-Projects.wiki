@@ -14,6 +14,9 @@ https://sourceforge.net/projects/zefania-sharp/files/Bibles/ENG/
 
 #Bible Translation Theory and Practice
 
+The Modular Aggregation of Principles of Bible Translation
+
+https://map.bloomfire.com/
 
 
 
