@@ -1,3 +1,8 @@
+#Open Source Bible Translation and Scriptural Engagement resources
+
+http://freely-given.org/
+
+
 #Bible Translation of different versions and languages 
 
 https://thedigitalbiblelibrary.org/
