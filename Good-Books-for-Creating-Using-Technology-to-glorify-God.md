@@ -4,7 +4,7 @@ What book, article, or blog post would you call _required reading_  for someone 
 
 ##*Culture Making*  by Andy Crouch
 
-##*Strong and Weak* Andy Crouch
+##*Strong and Weak* by Andy Crouch
 
 ##*The Next Story* by Tim Challies
 
