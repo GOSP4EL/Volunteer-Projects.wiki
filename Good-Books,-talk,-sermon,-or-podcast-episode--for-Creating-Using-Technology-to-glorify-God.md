@@ -30,3 +30,26 @@ by Louie Giglio
  "A collection of excerpts, from William Cameron Townsend and others, about the early guiding principles of Wycliffe Bible Translators and SIL: Science, Service, Recognition, Pioneering, Translation and Trust." by Townsend, William Cameron 
 
 ##"Uncle Cam: The Story of William Cameron Townsend," by James C. and Marti Hefley (Hodder & Stoughton Ltd. 1975) 
+
+----
+#Talk, Sermon or Podcast Episode
+
+##The Bible Project
+
+##Anil Dach Techs Moral Reckoning
+
+http://www.onbeing.org/programs/anil-dash-techs-moral-reckoning/
+
+#indigitous.org
+
+https://indigitous.org/resources/
+
+#Grit and Virtue
+
+https://gritandvirtue.com
+
+#Read Scripture
+http://readscripture.org/
+
+#Christian Technologist Conference(In Chinese, Taiwan)
+http://www.ces.org.tw/event/20161017/
