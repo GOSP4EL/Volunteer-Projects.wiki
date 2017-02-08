@@ -51,16 +51,19 @@ https://www.amazon.com/dp/B00EPIXV7W
 
 http://www.onbeing.org/programs/anil-dash-techs-moral-reckoning/
 
-#indigitous.org
+##indigitous.org
 
 https://indigitous.org/resources/
 
-#Grit and Virtue
+##Grit and Virtue
 
 https://gritandvirtue.com
 
-#Read Scripture
+##Read Scripture
 http://readscripture.org/
 
-#Christian Technologist Conference(In Chinese, Taiwan)
+##Christian Technologist Conference(In Chinese, Taiwan)
 http://www.ces.org.tw/event/20161017/
+
+##Internet Mission Forum(Chinese)
+http://www.internetmissionforum.org/
