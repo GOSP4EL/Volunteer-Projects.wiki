@@ -1,3 +1,5 @@
+#Books
+
 What book, article, or blog post would you call _required reading_  for someone who's interested in creating or using technology to glorify God?
 
 ##*Radical*  by David Platt
@@ -30,6 +32,15 @@ by Louie Giglio
  "A collection of excerpts, from William Cameron Townsend and others, about the early guiding principles of Wycliffe Bible Translators and SIL: Science, Service, Recognition, Pioneering, Translation and Trust." by Townsend, William Cameron 
 
 ##"Uncle Cam: The Story of William Cameron Townsend," by James C. and Marti Hefley (Hodder & Stoughton Ltd. 1975) 
+
+##*Weird Church*
+
+It's more about culture than tech, but the principles are there.
+https://vimeo.com/153575892
+
+##*God Loves the Freaks*.
+
+https://www.amazon.com/dp/B00EPIXV7W
 
 ----
 #Talk, Sermon or Podcast Episode
