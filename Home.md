@@ -26,23 +26,23 @@ Paul Brest, Nadia Roumani, and Jason Bade.<br />
 ❏ simplified contextualize http://nand2tetris.org/ to remote context 1 comment, posted July 2015<br />
 ❏ 简化的背景（http://nand2tetris.org/） ，2015年7月发布
 
-❏ simplfiied contextualized Linux from sracth to Chi. remote context, posted July 2015<br />
-❏ 中国偏远地区背景下，2015年7月发布
+❏ Simplified contextualized "Linux from scratch" to Chi. remote context, posted July 2015<br />
+❏ 中国偏远地区背景下，使用“Linux" 2015年7月发布
 
-❏ national leadership development, posted July 2015<br />
-❏ 全国性领袖发展，2015年7月发布
+❏ global/national Chinese Christian leadership development, posted July 2015<br />
+❏ 全球全国华人教会领袖发展，2015年7月发布
 
 ❏ remote BT（Bible Translation）/SE education/awareness program 1 comment, posted July 2015<br />
-❏ 偏远地区的圣经翻译，2015年7月发布
+❏ 透过科技遥距分享圣经翻译、联系异象，2015年7月发布
 
 ❏ remote technological literacy program, posted July 2015<br />
-❏ 偏远地区的扫盲计划，2015年7月发布
+❏ 遥距的扫盲计划，2015年7月发布
 
 ❏ MK/TCK internship program, posted July 2015<br />
-❏ 宣教士的子女，2015年7月发布
+❏ 宣教士的子女实习计划，2015年7月发布
 
 ❏ Curriculum Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)<br />
-❏ 中国的家庭教育课程的补充和圣经的核心价值（特别是移动的家庭）
+❏ 中国的家庭教育课程的补充和圣经的核心价值（特别是经常移徙的家庭）
 
 ❏ Education Consultation Support from educators and teachers of Global Chinese churches<br />
 ❏ 全球华人教会教育与教师咨询支持
