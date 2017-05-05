@@ -117,5 +117,7 @@ https://news.ycombinator.com/
 
 https://www.meetup.com/
 
+How to make an android phone as hotspot to share good news? See:
 
+https://app.box.com/s/dcm7stkfsekfol48a9oo
 
