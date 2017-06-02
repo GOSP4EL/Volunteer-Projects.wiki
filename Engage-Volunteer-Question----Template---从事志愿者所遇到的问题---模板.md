@@ -36,3 +36,19 @@
 
 ##Whom to contact?
 ##与谁联系
+
+
+
+-----
+# Question of Engaging Volunteers
+
+1. General question: How can we make good use of our non-traditional resources(e.g. ST visitor and volunteer, home country or cross-cultural)  for Sci. Translation and Engagement?
+a. How effective do we measure the effectiveness(the input/expense and outcome/outcome) of the participation in different cultural context?
+b.  Is there any guideline, best practice and policy for that？I had some suggestion here.
+
+2.What are the strategy and potential of scriptural engagement for diaspora, with diaspora and through diaspora in urban setting in general and in comparing context of west, non-west, different regions and specify countries or cities?
+a. What had been done or have been doing? What should be done?
+b. Why?
+c. How and Who?
+
+3.As the scriptural translation/engagement communities are delivering the cultural awareness to others, how are we aware of the dynamic of grid-group division among ourselves and global connectivity and other recent change in last ten years? How are the dynamics of grid-group change for cross-cultural workers and diaspora from west and non-west? 
