@@ -1,7 +1,7 @@
-#Welcome to GOSP4EL Global Open Source Projects for Evangelical Laities
-#欢迎来到为福音信徒创建的GOSP4EL全球开源福音项目
-#the Volunteer-Projects wiki!
-#项目介绍
+# Welcome to GOSP4EL Global Open Source Projects for Evangelical Laities
+# 欢迎来到为福音信徒创建的GOSP4EL全球开源福音项目
+# the Volunteer-Projects wiki!
+# 项目介绍
 
 Here are a list of projects that you can initiate, contribute and pray about them ....<br />
 右边有一系列你可以发起，贡献或者祷告的项目<br />
