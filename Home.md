@@ -45,23 +45,29 @@ Started following up Cantonese LMC alumni meeting around 2018 January.
 ABCD -- audio bible of Chinese dialects can help people link with Scripture App builder or simply the audio and text and multimedia Chinese version distribution to help with this. 
 
 
-❏ MK/TCK internship program, posted July 2015<br />
-❏ 宣教士的子女实习计划，2015年7月发布
+--❏ MK/TCK internship program, posted July 2015<br />
+--❏ 宣教士的子女实习计划，2015年7月发布
+There are need for internship program, not just for MK/TCK but also for other as well. Amyway, this can be part of the Curriculum and think tank in the indigituous project combined with the following two items.
 
 ❏ Curriculum Chinese Home Schooling supplement with Biblical Core Value(esp. for mobile family)<br />
-❏ 中国的家庭教育课程的补充和圣经的核心价值（特别是经常移徙的家庭）
-
 ❏ Education Consultation Support from educators and teachers of Global Chinese churches<br />
+❏ 中国的家庭教育课程的补充和圣经的核心价值（特别是经常移徙的家庭）
 ❏ 全球华人教会教育与教师咨询支持
+The above two + the internship program = 
+https://indigitous.org/projects/collaborative-online-asian-diaspora-christian-curriculum-thinktank/
+
 
 ## Governance and Administration
 ## 治理和管理
+This topic can be done with the leadership training and other kind of training based on Christian and biblical principles.
+--❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015<br />
+--❏ 解决冲突（例如：为全球或跨文化团队），2015年7月发布
 
-❏ conflict resolution(e.g. for Global or intercultural teams), posted July 2015<br />
-❏ 解决冲突（例如：为全球或跨文化团队），2015年7月发布
+--❏ project management training, posted July 2015<br />
+--❏ 项目管理培训，2015年7月发布
 
-❏ project management training, posted July 2015<br />
-❏ 项目管理培训，2015年7月发布
+
+
 
 ## Social Enterprise and Community Development
 ## 社区企业和社区管理
