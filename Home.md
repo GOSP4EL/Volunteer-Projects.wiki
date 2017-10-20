@@ -25,12 +25,15 @@ Paul Brest, Nadia Roumani, and Jason Bade.<br />
 
 ❏ simplified contextualize http://nand2tetris.org/ to remote context 1 comment, posted July 2015<br />
 ❏ 简化的背景（http://nand2tetris.org/） ，2015年7月发布
+The course seem to a bit abstract to some people.(Oct 2017)
 
 ❏ Simplified contextualized "Linux from scratch" to Chi. remote context, posted July 2015<br />
 ❏ 中国偏远地区背景下，使用“Linux" 2015年7月发布
+This is more like a personal project to gain experience.(Oct 2017)
 
-❏ global/national Chinese Christian leadership development, posted July 2015<br />
-❏ 全球全国华人教会领袖发展，2015年7月发布
+**❏ global/national Chinese Christian leadership development, posted July 2015<br />
+**❏ 全球全国华人教会领袖发展，2015年7月发布
+Started following up Cantonese LMC alumni meeting around 2018 January.
 
 ❏ remote BT（Bible Translation）/SE education/awareness program 1 comment, posted July 2015<br />
 ❏ 透过科技遥距分享圣经翻译、联系异象，2015年7月发布
