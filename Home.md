@@ -40,8 +40,10 @@ Started following up Cantonese LMC alumni meeting around 2018 January.
 ❏ remote BT（Bible Translation）/SE education/awareness program 1 comment, posted July 2015<br />
 ❏ 透过科技遥距分享圣经翻译、联系异象，2015年7月发布
 
-❏ remote technological literacy program, posted July 2015<br />
-❏ 遥距的扫盲计划，2015年7月发布
+--❏ remote technological literacy program, posted July 2015<br />
+-- ❏ 遥距的扫盲计划，2015年7月发布
+ABCD -- audio bible of Chinese dialects can help people link with Scripture App builder or simply the audio and text and multimedia Chinese version distribution to help with this. 
+
 
 ❏ MK/TCK internship program, posted July 2015<br />
 ❏ 宣教士的子女实习计划，2015年7月发布
