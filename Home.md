@@ -67,24 +67,13 @@ This topic can be done with the leadership training and other kind of training b
 --❏ 项目管理培训，2015年7月发布
 
 
-
-
-## Social Enterprise and Community Development
-## 社区企业和社区管理
-
-
-❏ social enterprise for BT, posted July 2015<br />
-❏ 圣经翻译的社会企业，2015年7月发布
-
-❏ BT for social enterprise, posted July 2015, Oct 2015 Jeremiah and his wife taking course<br />
-❏ 圣经翻译的社会企业，2015年7月发布，2015年10月Jeremiah和他的妻子一起授课
-
-
 ## Scriptural Translation and Engagement
 ##圣经的翻译和参与
 
 ❏ MTT-sitting program - adviser and team leader may be on leave for a long period or leaving, how can we contribute in order that mother tongue translator(MTT) can keep serving in their project effectively. Posted July 2015<br />
 ❏ MTT(母语翻译员) - 一个正在进行的程序 - 顾问和团队领导可能长期休假或离开，我们如何能够贡献，以便母语翻译员（MTT）能够有效地在他们的项目中继续服务。2015年7月发布
+Send an question to BT communities?
+
 
 ❏ Christian Fiction for Future Scriptural engagement, posted July 2015<br />
 ❏，2015年7月发布
