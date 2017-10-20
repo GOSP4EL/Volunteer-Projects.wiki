@@ -16,15 +16,17 @@ Paul Brest, Nadia Roumani, and Jason Bade.<br />
 # Partnership/Service Opportunity<br />
 # 合作、事奉机会<br />
 
+I tried to mark the relevant or significance with - and + sign.(October 2017)
 
 ## Education<br />
 ## 教育<br />
 
-❏ Technology Literacy for Majority World, posted July 2015<br />
-❏ 世界技术文化，2015年7月发布
+-❏ Technology Literacy for Majority World, posted July 2015<br />
+-❏ 世界技术文化，2015年7月发布
+There are other people are doing that and there will be a trend. One of my questions is that do we have to have technical engagement first before scriptural engagement? Do business engagement always start first before the missions? What is right/wrong about it?  
 
-❏ simplified contextualize http://nand2tetris.org/ to remote context 1 comment, posted July 2015<br />
-❏ 简化的背景（http://nand2tetris.org/） ，2015年7月发布
+-❏ simplified contextualize http://nand2tetris.org/ to remote context 1 comment, posted July 2015<br />
+-❏ 简化的背景（http://nand2tetris.org/） ，2015年7月发布
 The course seem to a bit abstract to some people.(Oct 2017)
 
 ❏ Simplified contextualized "Linux from scratch" to Chi. remote context, posted July 2015<br />
