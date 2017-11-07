@@ -71,4 +71,4 @@ https://www.meetup.com/CrossTechKC/events/243902491/
 
 http://blog.hackerearth.com/Webinar-Evaluating-Improving-Machine-Learning-Models
 
-
+https://github.com/mhosken/Deep-Learning-Papers-Reading-Roadmap
