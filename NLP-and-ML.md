@@ -2,7 +2,10 @@ Some of these are some dialogues or resource from the Kingdom Builder KBMM slack
 
 # NGO/Institutes applying NLP or MT relevant for BT or Christian Ministry
 
-## TBTA -- The Bible Translators' Assistant
+## ALL The Word( a.k.a. TBTA -- The Bible Translators' Assistant)
+
+http://alltheword.org/
+
 http://www.thebibletranslatorsassistant.org/
 
 ## Linguists' Assistant
