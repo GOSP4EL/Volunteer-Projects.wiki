@@ -14,7 +14,9 @@ https://www.globalbibleinitiative.org/
 
 https://www.slideshare.net/AndiWu/bibletech2013pptx
 
-## A Linguist-Friendly Machine Translation System for Low-Resource Languages: https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/33999/Lockwood_washington_0250O_14408.pdf;sequence=1
+## A Linguist-Friendly Machine Translation System for Low-Resource Languages:
+
+https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/33999/Lockwood_washington_0250O_14408.pdf;sequence=1
 
 ## Machine
 
