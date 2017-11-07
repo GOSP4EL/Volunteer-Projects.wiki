@@ -28,6 +28,8 @@ https://arxiv.org/pdf/1612.00005v1.pdf
 
 ## Resources from ML channel of Kingdom builder:
 
+Fast.AI: http://www.fast.ai/
+
 https://trello.com/b/Ykg8fpcH/learning-machine-learning-keras-version-015-release
 
 https://www.meetup.com/CrossTechKC/events/243902491/
