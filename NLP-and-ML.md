@@ -18,10 +18,13 @@ https://www.slideshare.net/AndiWu/bibletech2013pptx
 
 https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/33999/Lockwood_washington_0250O_14408.pdf;sequence=1
 
-## Machine
+## SIL Software Development
 
 Machine is a natural language processing library for .NET that is focused on providing tools for processing resource-poor languages.
 https://github.com/sillsdev/machine
+
+WEB-CAT
+https://github.com/sillsdev/web-cat
 
 ## Unfolding Word -- Translation Core
 
