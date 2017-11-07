@@ -29,10 +29,11 @@ https://unfoldingword.org/tc/
 
 ## Biblebot in Chinese
 
+An indigitous project(2017)
 
+## Chinese Voice input for Scripture search
 
-## Voice input for Scripture search
-
+An indigitous project(2017)
 
 
 # Resources
