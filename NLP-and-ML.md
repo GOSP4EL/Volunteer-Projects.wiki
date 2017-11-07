@@ -26,5 +26,12 @@ https://www.youtube.com/watch?v=deyOX6Mt_As
 Article: Google’s Multilingual Neural Machine Translation System: Enabling Zero-Shot Translation, 2016
 https://arxiv.org/pdf/1612.00005v1.pdf
 
+## Resources from ML channel of Kingdom builder:
+
+https://trello.com/b/Ykg8fpcH/learning-machine-learning-keras-version-015-release
+
+https://www.meetup.com/CrossTechKC/events/243902491/
+
+http://blog.hackerearth.com/Webinar-Evaluating-Improving-Machine-Learning-Models
 
 
