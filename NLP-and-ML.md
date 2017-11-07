@@ -27,6 +27,11 @@ https://github.com/sillsdev/machine
 
 https://unfoldingword.org/tc/
 
+## Biblebot in Chinese
+
+
+
+## Voice input for Scripture search
 
 
 
