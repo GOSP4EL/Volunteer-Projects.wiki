@@ -13,3 +13,9 @@ https://lingtran.net/LingTranSoft+Wiki<br/ >
 
 ❏ liaison for computer support, posted July 2015<br/ >
 ❏ 电脑联络，公布于2015年7月<br/ >
+
+---
+Resources of LT for Low Resource languages:
+
+https://www.darpa.mil/program/low-resource-languages-for-emergent-incidents
+https://deepblue.lib.umich.edu/handle/2027.42/113373
