@@ -7,3 +7,6 @@ Look for falshcard in http://ankisrs.net/<br/ >
 
 中文希伯来语学习资源 http://www.palgemayim.net/<br/ >
 
+https://biblearc.com/
+
+http://exegeticaltools.com/
