@@ -1,3 +1,8 @@
+#Bible Translation Manual
+
+https://www.academia.edu/36503416/Bible_Translation_Manual--translationAcademy or
+https://door43.org/u/Door43/en_ta/eccd2b1a6f/03-translate.html#choose-team
+
 #Open Source Bible Translation and Scriptural Engagement resources
 
 http://freely-given.org/
