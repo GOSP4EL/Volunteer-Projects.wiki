@@ -1,5 +1,3 @@
-# [Language Technology 语言科技](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Language-Technology-语言科技)
-
 # [Resource of Indigitous 数码一族资源](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Resource-of-Indigitous-数码一族资源)
 
 # [Information and Communication Technology](https://github.com/GOSP4EL/Volunteer-Projects/wiki/Information-and-Communication-Technology)
