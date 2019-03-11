@@ -8,33 +8,33 @@ Ethnomusicology and ethnoart is relatively new to some of the cross-cultural wor
 
 Pleas contact jeremiah_chung@hotmail.com, if you would like to post your need, share resources or your resolution of the needs here.
 
-#Free Course
+# Free Course
 
 https://www.coursera.org/learn/arts-culture-strategy/
 
 
-#Need
+# Need
 
-###pianist played musics and record in media file for mixing
+### pianist played musics and record in media file for mixing
 
-###technical consultant for recording and basic ascoustic
+### technical consultant for recording and basic ascoustic
 
-###volunteer mixing and editing to improve the quality of the songs
+### volunteer mixing and editing to improve the quality of the songs
 
 
-#Resources
+# Resources
 
 http://www.sil.org/arts-ethnomusicology
 
-###Audacity® is free, open source, cross-platform software for recording and editing sounds.
+### Audacity® is free, open source, cross-platform software for recording and editing sounds.
 http://www.audacityteam.org/
 
-###JianPu in Unicode
+### JianPu in Unicode
 http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=CipherMusic
 
-#Community
+# Community
 
-####Face book community
+#### Face book community
 EthnoArts(Public group)
 https://www.facebook.com/groups/293903130873/
 
